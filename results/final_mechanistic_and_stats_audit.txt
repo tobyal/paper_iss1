@@ -1,0 +1,163 @@
+LOCKED TEST PAIRS: total=435 | add_only=165 (37.9%) | mod_del=270 | <=510 BPE=134 | >510 BPE=301
+
+=== 1. STRATIFIED CAUSAL BREAKDOWN ON LOCKED TEST ===
+
+--- Subset: ALL (435) (n=435) ---
+  B0_unixcoder_official_seed42       | PRank=25.98% Tie=35.63% | PC= 0.23% PR=0.23% Net= +0.00% dZ=-0.1149
+  B0_unixcoder_official_seed43       | PRank=27.13% Tie=35.17% | PC= 0.00% PR=0.23% Net= -0.23% dZ=-0.1028
+  B1_unixcoder_weighted30_seed42     | PRank=24.83% Tie=33.79% | PC= 0.46% PR=1.61% Net= -1.15% dZ=-0.2048
+  B2_unixcoder_caclr_seed42          | PRank=29.89% Tie=30.57% | PC= 1.38% PR=2.53% Net= -1.15% dZ=-0.1303
+  B3_graphcodebert_official_seed42   | PRank=24.83% Tie=40.46% | PC= 0.46% PR=0.00% Net= +0.46% dZ=-0.0729
+  T1_surf_1024x3_seed42              | PRank=32.87% Tie=11.72% | PC= 0.46% PR=1.38% Net= -0.92% dZ=-0.0883
+  M1_unixcoder_1024_full_auxdiff_pair_seed42 | PRank=40.00% Tie=18.62% | PC= 1.15% PR=1.15% Net= +0.00% dZ=-0.0489
+  A2_wade_512x1_seed42               | PRank=49.20% Tie=30.34% | PC= 8.74% PR=2.30% Net= +6.44% dZ=+0.3716 | U_win= 48.7% (dU=+0.027) G_win= 44.4% (dG=+0.237)
+  A1_wade_no_diff_1024x5_seed42      | PRank=66.21% Tie= 3.22% | PC=11.26% PR=0.69% Net=+10.57% dZ=+0.2582 | U_win= 49.9% (dU=+0.005) G_win= 60.9% (dG=+0.130)
+  A3_wade_no_guard_1024x5_seed42     | PRank=64.14% Tie= 3.22% | PC=12.64% PR=2.76% Net= +9.89% dZ=+0.6523 | U_win= 63.4% (dU=+0.152) G_win=  0.0% (dG=+0.000)
+  H5_wade_1024x5_seed42              | PRank=64.60% Tie= 3.22% | PC= 9.66% PR=1.15% Net= +8.51% dZ=+0.3592 | U_win= 58.9% (dU=+0.020) G_win= 56.1% (dG=+0.266)
+  H5_wade_1024x5_seed43              | PRank=65.75% Tie= 3.22% | PC=12.64% PR=3.91% Net= +8.74% dZ=+0.7523 | U_win= 56.8% (dU=+0.049) G_win= 58.2% (dG=+0.547)
+  H5_wade_1024x5_seed44              | PRank=60.69% Tie= 3.22% | PC=11.72% PR=2.07% Net= +9.66% dZ=+0.4525 | U_win= 51.7% (dU=+0.001) G_win= 55.4% (dG=+0.315)
+  G1_gcb_wade_512x6_seed42           | PRank=58.16% Tie= 8.51% | PC=11.72% PR=1.38% Net=+10.34% dZ=+0.5256 | U_win= 49.9% (dU=+0.046) G_win= 48.3% (dG=+0.379)
+  G1_gcb_wade_512x6_seed43           | PRank=61.61% Tie= 8.51% | PC=10.34% PR=2.07% Net= +8.28% dZ=+0.3925 | U_win= 47.1% (dU=+0.007) G_win= 56.6% (dG=+0.364)
+  Q2_qwen15b_wade_causal_2048_seed42 | PRank=69.66% Tie= 5.98% | PC=13.33% PR=0.69% Net=+12.64% dZ=+0.4898 | U_win= 66.4% (dU=+0.158) G_win= 64.4% (dG=+0.847)
+  V1_cas_wade_hard12_seed42          | PRank=59.08% Tie= 3.22% | PC= 2.76% PR=1.38% Net= +1.38% dZ=+0.4616 | U_win= 57.5% (dU=+0.020) G_win= 54.0% (dG=+0.366)
+  CAS_WADE_T1_V1_a015                | PRank=40.00% Tie= 3.22% | PC= 1.61% PR=1.15% Net= +0.46% dZ=-0.0674
+  CAS_WADE_T1_V1_a035                | PRank=40.92% Tie= 3.22% | PC= 1.84% PR=1.38% Net= +0.46% dZ=-0.0395
+  CAS_WADE_B0_V1_a015                | PRank=45.29% Tie= 3.22% | PC= 0.46% PR=0.69% Net= -0.23% dZ=-0.1014
+
+--- Subset: add_only (n=165) ---
+  B0_unixcoder_official_seed42       | PRank=16.97% Tie=38.18% | PC= 0.61% PR=0.61% Net= +0.00% dZ=-0.2023
+  B0_unixcoder_official_seed43       | PRank=20.00% Tie=37.58% | PC= 0.00% PR=0.00% Net= +0.00% dZ=-0.1552
+  B1_unixcoder_weighted30_seed42     | PRank=21.21% Tie=36.97% | PC= 1.21% PR=1.82% Net= -0.61% dZ=-0.3106
+  B2_unixcoder_caclr_seed42          | PRank=25.45% Tie=36.36% | PC= 0.61% PR=3.03% Net= -2.42% dZ=-0.2316
+  B3_graphcodebert_official_seed42   | PRank=21.21% Tie=46.67% | PC= 0.61% PR=0.00% Net= +0.61% dZ=-0.1271
+  T1_surf_1024x3_seed42              | PRank=27.27% Tie= 9.09% | PC= 0.61% PR=2.42% Net= -1.82% dZ=-0.1366
+  M1_unixcoder_1024_full_auxdiff_pair_seed42 | PRank=33.94% Tie=24.24% | PC= 2.42% PR=0.61% Net= +1.82% dZ=-0.1003
+  A2_wade_512x1_seed42               | PRank=52.73% Tie=36.36% | PC=10.91% PR=1.21% Net= +9.70% dZ=+0.4810 | U_win= 50.3% (dU=+0.048) G_win= 42.4% (dG=+0.301)
+  A1_wade_no_diff_1024x5_seed42      | PRank=72.12% Tie= 1.82% | PC=17.58% PR=0.61% Net=+16.97% dZ=+0.3657 | U_win= 55.2% (dU=+0.016) G_win= 62.4% (dG=+0.175)
+  A3_wade_no_guard_1024x5_seed42     | PRank=70.91% Tie= 1.82% | PC=13.94% PR=1.21% Net=+12.73% dZ=+0.9486 | U_win= 72.1% (dU=+0.241) G_win=  0.0% (dG=+0.000)
+  H5_wade_1024x5_seed42              | PRank=68.48% Tie= 1.82% | PC=12.12% PR=0.61% Net=+11.52% dZ=+0.4379 | U_win= 65.5% (dU=+0.032) G_win= 57.6% (dG=+0.320)
+  H5_wade_1024x5_seed43              | PRank=69.09% Tie= 1.82% | PC=13.33% PR=2.42% Net=+10.91% dZ=+0.9717 | U_win= 57.0% (dU=+0.068) G_win= 63.6% (dG=+0.779)
+  H5_wade_1024x5_seed44              | PRank=66.06% Tie= 1.82% | PC=14.55% PR=1.21% Net=+13.33% dZ=+0.5881 | U_win= 56.4% (dU=+0.001) G_win= 57.6% (dG=+0.405)
+  G1_gcb_wade_512x6_seed42           | PRank=60.61% Tie= 9.70% | PC=14.55% PR=0.61% Net=+13.94% dZ=+0.7563 | U_win= 52.7% (dU=+0.068) G_win= 50.3% (dG=+0.502)
+  G1_gcb_wade_512x6_seed43           | PRank=63.64% Tie= 9.70% | PC=12.73% PR=1.82% Net=+10.91% dZ=+0.5535 | U_win= 52.7% (dU=+0.010) G_win= 61.2% (dG=+0.523)
+  Q2_qwen15b_wade_causal_2048_seed42 | PRank=72.12% Tie= 6.67% | PC=13.33% PR=0.00% Net=+13.33% dZ=+0.5670 | U_win= 67.9% (dU=+0.124) G_win= 69.7% (dG=+1.039)
+  V1_cas_wade_hard12_seed42          | PRank=56.97% Tie= 1.82% | PC= 1.21% PR=1.82% Net= -0.61% dZ=+0.4786 | U_win= 64.2% (dU=+0.032) G_win= 50.3% (dG=+0.362)
+  CAS_WADE_T1_V1_a015                | PRank=32.12% Tie= 1.82% | PC= 2.42% PR=1.82% Net= +0.61% dZ=-0.1154
+  CAS_WADE_T1_V1_a035                | PRank=34.55% Tie= 1.82% | PC= 2.42% PR=3.03% Net= -0.61% dZ=-0.0871
+  CAS_WADE_B0_V1_a015                | PRank=35.15% Tie= 1.82% | PC= 1.21% PR=1.21% Net= +0.00% dZ=-0.1873
+
+--- Subset: mod_del (n=270) ---
+  B0_unixcoder_official_seed42       | PRank=31.48% Tie=34.07% | PC= 0.00% PR=0.00% Net= +0.00% dZ=-0.0615
+  B0_unixcoder_official_seed43       | PRank=31.48% Tie=33.70% | PC= 0.00% PR=0.37% Net= -0.37% dZ=-0.0708
+  B1_unixcoder_weighted30_seed42     | PRank=27.04% Tie=31.85% | PC= 0.00% PR=1.48% Net= -1.48% dZ=-0.1401
+  B2_unixcoder_caclr_seed42          | PRank=32.59% Tie=27.04% | PC= 1.85% PR=2.22% Net= -0.37% dZ=-0.0684
+  B3_graphcodebert_official_seed42   | PRank=27.04% Tie=36.67% | PC= 0.37% PR=0.00% Net= +0.37% dZ=-0.0397
+  T1_surf_1024x3_seed42              | PRank=36.30% Tie=13.33% | PC= 0.37% PR=0.74% Net= -0.37% dZ=-0.0587
+  M1_unixcoder_1024_full_auxdiff_pair_seed42 | PRank=43.70% Tie=15.19% | PC= 0.37% PR=1.48% Net= -1.11% dZ=-0.0174
+  A2_wade_512x1_seed42               | PRank=47.04% Tie=26.67% | PC= 7.41% PR=2.96% Net= +4.44% dZ=+0.3048 | U_win= 47.8% (dU=+0.014) G_win= 45.6% (dG=+0.198)
+  A1_wade_no_diff_1024x5_seed42      | PRank=62.59% Tie= 4.07% | PC= 7.41% PR=0.74% Net= +6.67% dZ=+0.1925 | U_win= 46.7% (dU=-0.001) G_win= 60.0% (dG=+0.102)
+  A3_wade_no_guard_1024x5_seed42     | PRank=60.00% Tie= 4.07% | PC=11.85% PR=3.70% Net= +8.15% dZ=+0.4713 | U_win= 58.1% (dU=+0.098) G_win=  0.0% (dG=+0.000)
+  H5_wade_1024x5_seed42              | PRank=62.22% Tie= 4.07% | PC= 8.15% PR=1.48% Net= +6.67% dZ=+0.3111 | U_win= 54.8% (dU=+0.014) G_win= 55.2% (dG=+0.233)
+  H5_wade_1024x5_seed43              | PRank=63.70% Tie= 4.07% | PC=12.22% PR=4.81% Net= +7.41% dZ=+0.6181 | U_win= 56.7% (dU=+0.038) G_win= 54.8% (dG=+0.405)
+  H5_wade_1024x5_seed44              | PRank=57.41% Tie= 4.07% | PC=10.00% PR=2.59% Net= +7.41% dZ=+0.3697 | U_win= 48.9% (dU=+0.000) G_win= 54.1% (dG=+0.260)
+  G1_gcb_wade_512x6_seed42           | PRank=56.67% Tie= 7.78% | PC=10.00% PR=1.85% Net= +8.15% dZ=+0.3846 | U_win= 48.1% (dU=+0.033) G_win= 47.0% (dG=+0.303)
+  G1_gcb_wade_512x6_seed43           | PRank=60.37% Tie= 7.78% | PC= 8.89% PR=2.22% Net= +6.67% dZ=+0.2941 | U_win= 43.7% (dU=+0.006) G_win= 53.7% (dG=+0.266)
+  Q2_qwen15b_wade_causal_2048_seed42 | PRank=68.15% Tie= 5.56% | PC=13.33% PR=1.11% Net=+12.22% dZ=+0.4426 | U_win= 65.6% (dU=+0.179) G_win= 61.1% (dG=+0.729)
+  V1_cas_wade_hard12_seed42          | PRank=60.37% Tie= 4.07% | PC= 3.70% PR=1.11% Net= +2.59% dZ=+0.4512 | U_win= 53.3% (dU=+0.012) G_win= 56.3% (dG=+0.368)
+  CAS_WADE_T1_V1_a015                | PRank=44.81% Tie= 4.07% | PC= 1.11% PR=0.74% Net= +0.37% dZ=-0.0380
+  CAS_WADE_T1_V1_a035                | PRank=44.81% Tie= 4.07% | PC= 1.48% PR=0.37% Net= +1.11% dZ=-0.0105
+  CAS_WADE_B0_V1_a015                | PRank=51.48% Tie= 4.07% | PC= 0.00% PR=0.37% Net= -0.37% dZ=-0.0489
+
+--- Subset: <=510 BPE (n=134) ---
+  B0_unixcoder_official_seed42       | PRank=31.34% Tie=13.43% | PC= 0.00% PR=0.00% Net= +0.00% dZ=-0.1978
+  B0_unixcoder_official_seed43       | PRank=32.84% Tie=12.69% | PC= 0.00% PR=0.75% Net= -0.75% dZ=-0.1955
+  B1_unixcoder_weighted30_seed42     | PRank=32.09% Tie= 5.97% | PC= 0.75% PR=2.99% Net= -2.24% dZ=-0.3474
+  B2_unixcoder_caclr_seed42          | PRank=39.55% Tie= 0.00% | PC= 1.49% PR=2.24% Net= -0.75% dZ=-0.2691
+  B3_graphcodebert_official_seed42   | PRank=31.34% Tie= 8.96% | PC= 0.00% PR=0.00% Net= +0.00% dZ=-0.1964
+  T1_surf_1024x3_seed42              | PRank=32.09% Tie= 9.70% | PC= 0.00% PR=2.24% Net= -2.24% dZ=-0.1676
+  M1_unixcoder_1024_full_auxdiff_pair_seed42 | PRank=44.03% Tie= 5.22% | PC= 0.75% PR=1.49% Net= -0.75% dZ=-0.0022
+  A2_wade_512x1_seed42               | PRank=73.13% Tie= 0.00% | PC=14.18% PR=1.49% Net=+12.69% dZ=+0.6735 | U_win= 71.6% (dU=+0.026) G_win= 69.4% (dG=+0.452)
+  A1_wade_no_diff_1024x5_seed42      | PRank=73.13% Tie= 0.00% | PC=16.42% PR=0.75% Net=+15.67% dZ=+0.4284 | U_win= 56.7% (dU=+0.006) G_win= 66.4% (dG=+0.181)
+  A3_wade_no_guard_1024x5_seed42     | PRank=75.37% Tie= 0.00% | PC=14.93% PR=1.49% Net=+13.43% dZ=+1.2367 | U_win= 73.1% (dU=+0.218) G_win=  0.0% (dG=+0.000)
+  H5_wade_1024x5_seed42              | PRank=78.36% Tie= 0.00% | PC=11.94% PR=1.49% Net=+10.45% dZ=+0.7130 | U_win= 65.7% (dU=+0.026) G_win= 70.1% (dG=+0.478)
+  H5_wade_1024x5_seed43              | PRank=73.88% Tie= 0.00% | PC=13.43% PR=4.48% Net= +8.96% dZ=+1.1553 | U_win= 60.4% (dU=+0.077) G_win= 67.2% (dG=+0.717)
+  H5_wade_1024x5_seed44              | PRank=65.67% Tie= 0.00% | PC=17.91% PR=0.00% Net=+17.91% dZ=+0.7920 | U_win= 53.7% (dU=-0.000) G_win= 66.4% (dG=+0.518)
+  G1_gcb_wade_512x6_seed42           | PRank=64.93% Tie= 0.00% | PC=12.69% PR=2.24% Net=+10.45% dZ=+0.8615 | U_win= 64.9% (dU=+0.072) G_win= 56.7% (dG=+0.536)
+  G1_gcb_wade_512x6_seed43           | PRank=71.64% Tie= 0.00% | PC=13.43% PR=4.48% Net= +8.96% dZ=+0.6574 | U_win= 58.2% (dU=+0.014) G_win= 72.4% (dG=+0.495)
+  Q2_qwen15b_wade_causal_2048_seed42 | PRank=73.88% Tie= 0.75% | PC=15.67% PR=0.75% Net=+14.93% dZ=+0.6500 | U_win= 67.9% (dU=+0.196) G_win= 73.9% (dG=+1.138)
+  V1_cas_wade_hard12_seed42          | PRank=64.93% Tie= 0.00% | PC= 2.99% PR=2.99% Net= +0.00% dZ=+0.7691 | U_win= 61.2% (dU=-0.003) G_win= 63.4% (dG=+0.636)
+  CAS_WADE_T1_V1_a015                | PRank=40.30% Tie= 0.00% | PC= 0.00% PR=1.49% Net= -1.49% dZ=-0.1550
+  CAS_WADE_T1_V1_a035                | PRank=40.30% Tie= 0.00% | PC= 0.00% PR=2.24% Net= -2.24% dZ=-0.1382
+  CAS_WADE_B0_V1_a015                | PRank=41.79% Tie= 0.00% | PC= 0.00% PR=0.00% Net= +0.00% dZ=-0.1913
+
+--- Subset: >510 BPE (n=301) ---
+  B0_unixcoder_official_seed42       | PRank=23.59% Tie=45.51% | PC= 0.33% PR=0.33% Net= +0.00% dZ=-0.0780
+  B0_unixcoder_official_seed43       | PRank=24.58% Tie=45.18% | PC= 0.00% PR=0.00% Net= +0.00% dZ=-0.0616
+  B1_unixcoder_weighted30_seed42     | PRank=21.59% Tie=46.18% | PC= 0.33% PR=1.00% Net= -0.66% dZ=-0.1413
+  B2_unixcoder_caclr_seed42          | PRank=25.58% Tie=44.19% | PC= 1.33% PR=2.66% Net= -1.33% dZ=-0.0685
+  B3_graphcodebert_official_seed42   | PRank=21.93% Tie=54.49% | PC= 0.66% PR=0.00% Net= +0.66% dZ=-0.0179
+  T1_surf_1024x3_seed42              | PRank=33.22% Tie=12.62% | PC= 0.66% PR=1.00% Net= -0.33% dZ=-0.0529
+  M1_unixcoder_1024_full_auxdiff_pair_seed42 | PRank=38.21% Tie=24.58% | PC= 1.33% PR=1.00% Net= +0.33% dZ=-0.0696
+  A2_wade_512x1_seed42               | PRank=38.54% Tie=43.85% | PC= 6.31% PR=2.66% Net= +3.65% dZ=+0.2372 | U_win= 38.5% (dU=+0.027) G_win= 33.2% (dG=+0.142)
+  A1_wade_no_diff_1024x5_seed42      | PRank=63.12% Tie= 4.65% | PC= 8.97% PR=0.66% Net= +8.31% dZ=+0.1824 | U_win= 46.8% (dU=+0.005) G_win= 58.5% (dG=+0.107)
+  A3_wade_no_guard_1024x5_seed42     | PRank=59.14% Tie= 4.65% | PC=11.63% PR=3.32% Net= +8.31% dZ=+0.3922 | U_win= 59.1% (dU=+0.123) G_win=  0.0% (dG=+0.000)
+  H5_wade_1024x5_seed42              | PRank=58.47% Tie= 4.65% | PC= 8.64% PR=1.00% Net= +7.64% dZ=+0.2017 | U_win= 55.8% (dU=+0.018) G_win= 49.8% (dG=+0.172)
+  H5_wade_1024x5_seed43              | PRank=62.13% Tie= 4.65% | PC=12.29% PR=3.65% Net= +8.64% dZ=+0.5728 | U_win= 55.1% (dU=+0.037) G_win= 54.2% (dG=+0.471)
+  H5_wade_1024x5_seed44              | PRank=58.47% Tie= 4.65% | PC= 8.97% PR=2.99% Net= +5.98% dZ=+0.3014 | U_win= 50.8% (dU=+0.001) G_win= 50.5% (dG=+0.225)
+  G1_gcb_wade_512x6_seed42           | PRank=55.15% Tie=12.29% | PC=11.30% PR=1.00% Net=+10.30% dZ=+0.3761 | U_win= 43.2% (dU=+0.035) G_win= 44.5% (dG=+0.309)
+  G1_gcb_wade_512x6_seed43           | PRank=57.14% Tie=12.29% | PC= 8.97% PR=1.00% Net= +7.97% dZ=+0.2746 | U_win= 42.2% (dU=+0.005) G_win= 49.5% (dG=+0.305)
+  Q2_qwen15b_wade_causal_2048_seed42 | PRank=67.77% Tie= 8.31% | PC=12.29% PR=0.66% Net=+11.63% dZ=+0.4184 | U_win= 65.8% (dU=+0.141) G_win= 60.1% (dG=+0.718)
+  V1_cas_wade_hard12_seed42          | PRank=56.48% Tie= 4.65% | PC= 2.66% PR=0.66% Net= +1.99% dZ=+0.3247 | U_win= 55.8% (dU=+0.030) G_win= 49.8% (dG=+0.245)
+  CAS_WADE_T1_V1_a015                | PRank=39.87% Tie= 4.65% | PC= 2.33% PR=1.00% Net= +1.33% dZ=-0.0284
+  CAS_WADE_T1_V1_a035                | PRank=41.20% Tie= 4.65% | PC= 2.66% PR=1.00% Net= +1.66% dZ=+0.0044
+  CAS_WADE_B0_V1_a015                | PRank=46.84% Tie= 4.65% | PC= 0.66% PR=1.00% Net= -0.33% dZ=-0.0614
+
+=== 2. STATISTICAL SIGNIFICANCE (10,000 PAIRED BOOTSTRAP + EXACT MCNEMAR) ===
+  H5_wade_1024x5_seed42 vs B0_unixcoder_official_seed42:
+    dP-Rank = +38.62% 95%CI=[+32.64, +44.60] McNemar p=4.16e-29 (wins 206 vs 38)
+    dP-Net  = +8.51% 95%CI=[+5.52, +11.72] boot p=0.0000
+  H5_wade_1024x5_seed43 vs B0_unixcoder_official_seed42:
+    dP-Rank = +39.77% 95%CI=[+33.79, +45.75] McNemar p=7.84e-31 (wins 209 vs 36)
+    dP-Net  = +8.74% 95%CI=[+5.06, +12.64] boot p=0.0000
+  H5_wade_1024x5_seed44 vs B0_unixcoder_official_seed42:
+    dP-Rank = +34.71% 95%CI=[+28.51, +40.69] McNemar p=1.92e-23 (wins 197 vs 46)
+    dP-Net  = +9.66% 95%CI=[+6.44, +13.10] boot p=0.0000
+  H5_wade_1024x5_seed43 vs B2_unixcoder_caclr_seed42:
+    dP-Rank = +35.86% 95%CI=[+29.66, +42.07] McNemar p=3.58e-25 (wins 199 vs 43)
+    dP-Net  = +9.89% 95%CI=[+5.75, +14.02] boot p=0.0000
+  H5_wade_1024x5_seed43 vs A2_wade_512x1_seed42:
+    dP-Rank = +16.55% 95%CI=[+10.80, +22.30] McNemar p=5.75e-08 (wins 124 vs 52)
+    dP-Net  = +2.30% 95%CI=[-2.07, +6.67] boot p=0.1599
+  G1_gcb_wade_512x6_seed42 vs B3_graphcodebert_official_seed42:
+    dP-Rank = +33.33% 95%CI=[+27.36, +39.31] McNemar p=2.98e-23 (wins 186 vs 41)
+    dP-Net  = +9.89% 95%CI=[+6.67, +13.10] boot p=0.0000
+  G1_gcb_wade_512x6_seed43 vs B3_graphcodebert_official_seed42:
+    dP-Rank = +36.78% 95%CI=[+30.80, +42.76] McNemar p=4.95e-27 (wins 199 vs 39)
+    dP-Net  = +7.82% 95%CI=[+4.60, +11.26] boot p=0.0000
+  Q2_qwen15b_wade_causal_2048_seed42 vs B0_unixcoder_official_seed42:
+    dP-Rank = +43.68% 95%CI=[+37.93, +49.43] McNemar p=6.82e-37 (wins 220 vs 30)
+    dP-Net  = +12.64% 95%CI=[+9.20, +16.09] boot p=0.0000
+  Q2_qwen15b_wade_causal_2048_seed42 vs B2_unixcoder_caclr_seed42:
+    dP-Rank = +39.77% 95%CI=[+33.33, +45.98] McNemar p=6.54e-29 (wins 216 vs 43)
+    dP-Net  = +13.79% 95%CI=[+10.11, +17.47] boot p=0.0000
+  M1_unixcoder_1024_full_auxdiff_pair_seed42 vs B0_unixcoder_official_seed42:
+    dP-Rank = +14.02% 95%CI=[+8.51, +19.54] McNemar p=1.25e-06 (wins 109 vs 48)
+    dP-Net  = +0.00% 95%CI=[-1.61, +1.61] boot p=0.5552
+  M1_unixcoder_1024_full_auxdiff_pair_seed42 vs B2_unixcoder_caclr_seed42:
+    dP-Rank = +10.11% 95%CI=[+4.14, +16.09] McNemar p=1.21e-03 (wins 111 vs 67)
+    dP-Net  = +1.15% 95%CI=[-1.15, +3.45] boot p=0.1836
+  CAS_WADE_T1_V1_a035 vs B0_unixcoder_official_seed42:
+    dP-Rank = +14.94% 95%CI=[+9.43, +20.46] McNemar p=4.51e-07 (wins 115 vs 50)
+    dP-Net  = +0.46% 95%CI=[-1.15, +2.07] boot p=0.3586
+  CAS_WADE_B0_V1_a015 vs B0_unixcoder_official_seed42:
+    dP-Rank = +19.31% 95%CI=[+15.63, +23.22] McNemar p=2.25e-24 (wins 85 vs 1)
+    dP-Net  = -0.23% 95%CI=[-1.38, +0.69] boot p=0.7582
+
+=== 3. TOP-0.5% FP AUDIT (f_fix SHARE & BENIGN LENGTH CORRELATION ON TEST_ALL) ===
+  B0_unixcoder_official_seed42       | benign Spearman(score,len)=+0.6564 | Top-0.5% FPs=121: f_fix=34 ( 28.1%), med_BPE=1425
+  B2_unixcoder_caclr_seed42          | benign Spearman(score,len)=+0.7035 | Top-0.5% FPs=121: f_fix=29 ( 24.0%), med_BPE=1092
+  T1_surf_1024x3_seed42              | benign Spearman(score,len)=+0.7624 | Top-0.5% FPs=121: f_fix=41 ( 33.9%), med_BPE=1573
+  CAS_WADE_B0_V1_a015                | benign Spearman(score,len)=+0.6589 | Top-0.5% FPs=121: f_fix=32 ( 26.4%), med_BPE=1497
+  CAS_WADE_T1_V1_a015                | benign Spearman(score,len)=+0.7635 | Top-0.5% FPs=121: f_fix=38 ( 31.4%), med_BPE=1579
+  CAS_WADE_T1_V1_a035                | benign Spearman(score,len)=+0.7639 | Top-0.5% FPs=121: f_fix=34 ( 28.1%), med_BPE=1690
+  H5_wade_1024x5_seed43              | benign Spearman(score,len)=-0.5162 | Top-0.5% FPs=121: f_fix=1 (  0.8%), med_BPE=68

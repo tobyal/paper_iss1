@@ -1,0 +1,11 @@
+data/
+checkpoints/
+baseline/
+docs/arxiv_src/
+logs/
+*.npz
+*.npy
+*.pt
+*.tar.gz
+__pycache__/
+*.pyc
