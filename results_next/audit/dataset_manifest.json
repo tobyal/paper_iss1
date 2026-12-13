@@ -1,0 +1,755 @@
+{
+  "generated_at": "2026-12-14 03:39:21",
+  "source_version": "PrimeVul-v0.1 (released 2024-09-05, metadata-complete subset of Original Release)",
+  "seed_paper_arxiv_v2_counts": {
+    "total_vul": 6968,
+    "total_benign": 228800,
+    "total_pairs": 5480,
+    "test_pairs": 564
+  },
+  "files": {
+    "primevul_train.jsonl": {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_pvl/data/primevul_train.jsonl",
+      "bytes": 470918175,
+      "mtime": "2026-12-12 22:46:54",
+      "sha256": "5cadee7f3383124cc26ef6e67c8dd76c321e5461c94bef399a2f03a28767e6f5",
+      "n_rows": 175797,
+      "n_pos": 4862,
+      "n_neg": 170935,
+      "pos_rate_pct": 2.7657,
+      "schema_keys": [
+        "commit_id",
+        "commit_message",
+        "commit_url",
+        "cve",
+        "cve_desc",
+        "cwe",
+        "file_hash",
+        "file_name",
+        "func",
+        "func_hash",
+        "idx",
+        "nvd_url",
+        "project",
+        "project_url",
+        "target"
+      ]
+    },
+    "primevul_train_paired.jsonl": {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_pvl/data/primevul_train_paired.jsonl",
+      "bytes": 52560540,
+      "mtime": "2026-12-12 22:38:29",
+      "sha256": "1b2853c09ac10b5b60d8e995cbf4461b65414dcf90e0cc5086b788caeae1aaaa",
+      "n_rows": 7578,
+      "n_pos": 3789,
+      "n_neg": 3789,
+      "pos_rate_pct": 50.0,
+      "schema_keys": [
+        "commit_id",
+        "commit_message",
+        "commit_url",
+        "cve",
+        "cve_desc",
+        "cwe",
+        "file_hash",
+        "file_name",
+        "func",
+        "func_hash",
+        "idx",
+        "nvd_url",
+        "project",
+        "project_url",
+        "target"
+      ]
+    },
+    "primevul_valid.jsonl": {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_pvl/data/primevul_valid.jsonl",
+      "bytes": 63564497,
+      "mtime": "2026-12-12 22:38:41",
+      "sha256": "7f0b4d05b063c20d5cf57478128538b8c0c36354e8def7f2d4febe6773b9dc7c",
+      "n_rows": 23948,
+      "n_pos": 593,
+      "n_neg": 23355,
+      "pos_rate_pct": 2.4762,
+      "schema_keys": [
+        "commit_id",
+        "commit_message",
+        "commit_url",
+        "cve",
+        "cve_desc",
+        "cwe",
+        "file_hash",
+        "file_name",
+        "func",
+        "func_hash",
+        "idx",
+        "nvd_url",
+        "project",
+        "project_url",
+        "target"
+      ]
+    },
+    "primevul_valid_paired.jsonl": {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_pvl/data/primevul_valid_paired.jsonl",
+      "bytes": 5655335,
+      "mtime": "2026-12-12 22:38:31",
+      "sha256": "14516b7168e8d158e1e9fbeb163b655dd704eafd82c734e86cddc84c564b4285",
+      "n_rows": 960,
+      "n_pos": 480,
+      "n_neg": 480,
+      "pos_rate_pct": 50.0,
+      "schema_keys": [
+        "commit_id",
+        "commit_message",
+        "commit_url",
+        "cve",
+        "cve_desc",
+        "cwe",
+        "file_hash",
+        "file_name",
+        "func",
+        "func_hash",
+        "idx",
+        "nvd_url",
+        "project",
+        "project_url",
+        "target"
+      ]
+    },
+    "primevul_test.jsonl": {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_pvl/data/primevul_test.jsonl",
+      "bytes": 66064689,
+      "mtime": "2026-12-12 22:38:49",
+      "sha256": "c9dcab5ee897da36eccf0dbb3b510de2dab66a7dec681af29a7a28c8a53331c4",
+      "n_rows": 24788,
+      "n_pos": 549,
+      "n_neg": 24239,
+      "pos_rate_pct": 2.2148,
+      "schema_keys": [
+        "commit_id",
+        "commit_message",
+        "commit_url",
+        "cve",
+        "cve_desc",
+        "cwe",
+        "file_hash",
+        "file_name",
+        "func",
+        "func_hash",
+        "idx",
+        "nvd_url",
+        "project",
+        "project_url",
+        "target"
+      ]
+    },
+    "primevul_test_paired.jsonl": {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_pvl/data/primevul_test_paired.jsonl",
+      "bytes": 6033298,
+      "mtime": "2026-12-12 22:38:34",
+      "sha256": "384758c25142b640f1768bb0d334c43f315c580022ae94973c66e77128fb3821",
+      "n_rows": 870,
+      "n_pos": 435,
+      "n_neg": 435,
+      "pos_rate_pct": 50.0,
+      "schema_keys": [
+        "commit_id",
+        "commit_message",
+        "commit_url",
+        "cve",
+        "cve_desc",
+        "cwe",
+        "file_hash",
+        "file_name",
+        "func",
+        "func_hash",
+        "idx",
+        "nvd_url",
+        "project",
+        "project_url",
+        "target"
+      ]
+    }
+  },
+  "splits": {},
+  "pairing_integrity": {
+    "train": {
+      "n_pairs": 3789,
+      "opposite_target": 3789,
+      "same_commit_id": 3772,
+      "same_project": 3784,
+      "same_cve": 3772,
+      "same_file_name": 3583,
+      "exact_identical_code_pairs": 0,
+      "ws_norm_identical_code_pairs": 0,
+      "n_unique_cves": 3264,
+      "n_pairs_with_cve": 3789,
+      "n_unique_commits": 3532,
+      "n_pairs_with_commit": 3789,
+      "n_unique_projects": 545,
+      "n_unique_primary_cwes": 111,
+      "top10_projects": [
+        [
+          "linux",
+          759
+        ],
+        [
+          "ImageMagick",
+          239
+        ],
+        [
+          "Chrome",
+          234
+        ],
+        [
+          "Android",
+          125
+        ],
+        [
+          "qemu",
+          118
+        ],
+        [
+          "openssl",
+          96
+        ],
+        [
+          "php-src",
+          93
+        ],
+        [
+          "linux-2.6",
+          75
+        ],
+        [
+          "FFmpeg",
+          66
+        ],
+        [
+          "tcpdump",
+          62
+        ]
+      ],
+      "top10_cwes": [
+        [
+          "CWE-119",
+          522
+        ],
+        [
+          "CWE-125",
+          394
+        ],
+        [
+          "CWE-20",
+          349
+        ],
+        [
+          "CWE-787",
+          258
+        ],
+        [
+          "CWE-476",
+          218
+        ],
+        [
+          "CWE-200",
+          210
+        ],
+        [
+          "CWE-416",
+          177
+        ],
+        [
+          "CWE-399",
+          148
+        ],
+        [
+          "CWE-264",
+          141
+        ],
+        [
+          "CWE-190",
+          139
+        ]
+      ],
+      "max_pairs_per_cve": 19,
+      "max_pairs_per_commit": 14,
+      "multi_pair_cves": 360,
+      "multi_pair_commits": 167,
+      "anomalies_count": 17,
+      "anomalies_sample": [
+        {
+          "pair_i": 2117,
+          "reason": "diff_commit(f0232a2a45dfd003c1faf6079497895df3ab0ee1 vs 8ca35831e91c3db8c6d281d09b605001003bec08)",
+          "v_idx": 195818,
+          "x_idx": 60043
+        },
+        {
+          "pair_i": 2333,
+          "reason": "diff_commit(3c2aebbedd37fab054e80f2e315de07d7e9b5bdb vs 961b10cdd71403072fb99401a45f3bef6ce53626)",
+          "v_idx": 199221,
+          "x_idx": 14398
+        },
+        {
+          "pair_i": 2361,
+          "reason": "diff_commit(a25fd09f74fb83499396935a96d63bb7cb8e2c58 vs 7fdc83b0364005a0b5ed869230dd81752ba022e8)",
+          "v_idx": 199823,
+          "x_idx": 77460
+        },
+        {
+          "pair_i": 2434,
+          "reason": "diff_commit(940973ae0b45c9b6817bab8e4cf4df99a9ef83d7 vs 3251bdcf1c67427d964517053c3d185b46e618e8)",
+          "v_idx": 200657,
+          "x_idx": 187226
+        },
+        {
+          "pair_i": 2527,
+          "reason": "diff_commit(42900956dc461dfe7fb91d93361d10737c1602b3 vs 0d9a4d98bfdf4acd2c0138d4aaeb4e2e0934bd84)",
+          "v_idx": 202134,
+          "x_idx": 173474
+        },
+        {
+          "pair_i": 2530,
+          "reason": "diff_commit(5b3033a2b355068c11fe637e14ac742d273f076e vs b499389da21d89d32deff500376c5ee4f8f0b04c)",
+          "v_idx": 202142,
+          "x_idx": 155111
+        },
+        {
+          "pair_i": 2604,
+          "reason": "diff_commit(98f6da60b9d463c617e631fc254cf6d66f2e8e3c vs c501a58f8d5650c8ba21d447c0d6f07eafcb0f15)",
+          "v_idx": 202931,
+          "x_idx": 14448
+        },
+        {
+          "pair_i": 2630,
+          "reason": "diff_commit(a6257663824c63abb3c62c4dd62455fe6f63d958 vs 8354763b90490d4105695df52674d0fcef823e92)",
+          "v_idx": 204020,
+          "x_idx": 174145
+        },
+        {
+          "pair_i": 2648,
+          "reason": "diff_commit(c22cbd8bdf8ff2ae372f94391a4be2d322b36b41 vs e5285319229a5d77bf316bb0d3a6cbd3cb8666d9)",
+          "v_idx": 204198,
+          "x_idx": 58747
+        },
+        {
+          "pair_i": 2665,
+          "reason": "diff_commit(48fb6f4db940e92cfb16cd878cddd59ea6120d06 vs fbe0e839d1e22d88810f3ee3e2f1479be4c0aa4a)",
+          "v_idx": 204372,
+          "x_idx": 174120
+        }
+      ],
+      "missing_from_unpaired_count": 0,
+      "missing_from_unpaired_idxs": []
+    },
+    "valid": {
+      "n_pairs": 480,
+      "opposite_target": 480,
+      "same_commit_id": 480,
+      "same_project": 480,
+      "same_cve": 480,
+      "same_file_name": 468,
+      "exact_identical_code_pairs": 0,
+      "ws_norm_identical_code_pairs": 0,
+      "n_unique_cves": 451,
+      "n_pairs_with_cve": 480,
+      "n_unique_commits": 459,
+      "n_pairs_with_commit": 480,
+      "n_unique_projects": 176,
+      "n_unique_primary_cwes": 63,
+      "top10_projects": [
+        [
+          "linux",
+          74
+        ],
+        [
+          "tensorflow",
+          58
+        ],
+        [
+          "gpac",
+          18
+        ],
+        [
+          "php-src",
+          15
+        ],
+        [
+          "FreeRDP",
+          15
+        ],
+        [
+          "ImageMagick",
+          9
+        ],
+        [
+          "ImageMagick6",
+          9
+        ],
+        [
+          "linux-2.6",
+          8
+        ],
+        [
+          "sqlite",
+          7
+        ],
+        [
+          "Pillow",
+          7
+        ]
+      ],
+      "top10_cwes": [
+        [
+          "CWE-787",
+          80
+        ],
+        [
+          "CWE-125",
+          61
+        ],
+        [
+          "CWE-476",
+          44
+        ],
+        [
+          "CWE-703",
+          35
+        ],
+        [
+          "CWE-369",
+          31
+        ],
+        [
+          "CWE-416",
+          25
+        ],
+        [
+          "CWE-190",
+          20
+        ],
+        [
+          "CWE-200",
+          15
+        ],
+        [
+          "CWE-119",
+          14
+        ],
+        [
+          "CWE-401",
+          13
+        ]
+      ],
+      "max_pairs_per_cve": 7,
+      "max_pairs_per_commit": 7,
+      "multi_pair_cves": 19,
+      "multi_pair_commits": 11,
+      "anomalies_count": 0,
+      "anomalies_sample": [],
+      "missing_from_unpaired_count": 0,
+      "missing_from_unpaired_idxs": []
+    },
+    "test": {
+      "n_pairs": 435,
+      "opposite_target": 435,
+      "same_commit_id": 433,
+      "same_project": 435,
+      "same_cve": 433,
+      "same_file_name": 419,
+      "exact_identical_code_pairs": 0,
+      "ws_norm_identical_code_pairs": 0,
+      "n_unique_cves": 410,
+      "n_pairs_with_cve": 435,
+      "n_unique_commits": 421,
+      "n_pairs_with_commit": 435,
+      "n_unique_projects": 143,
+      "n_unique_primary_cwes": 62,
+      "top10_projects": [
+        [
+          "tensorflow",
+          72
+        ],
+        [
+          "linux",
+          57
+        ],
+        [
+          "vim",
+          38
+        ],
+        [
+          "gpac",
+          16
+        ],
+        [
+          "php-src",
+          11
+        ],
+        [
+          "radare2",
+          10
+        ],
+        [
+          "pjproject",
+          9
+        ],
+        [
+          "mruby",
+          8
+        ],
+        [
+          "ImageMagick",
+          8
+        ],
+        [
+          "ImageMagick6",
+          7
+        ]
+      ],
+      "top10_cwes": [
+        [
+          "CWE-787",
+          72
+        ],
+        [
+          "CWE-125",
+          47
+        ],
+        [
+          "CWE-703",
+          47
+        ],
+        [
+          "CWE-476",
+          39
+        ],
+        [
+          "CWE-416",
+          29
+        ],
+        [
+          "CWE-200",
+          16
+        ],
+        [
+          "CWE-369",
+          14
+        ],
+        [
+          "CWE-20",
+          14
+        ],
+        [
+          "CWE-119",
+          14
+        ],
+        [
+          "CWE-617",
+          12
+        ]
+      ],
+      "max_pairs_per_cve": 3,
+      "max_pairs_per_commit": 3,
+      "multi_pair_cves": 22,
+      "multi_pair_commits": 12,
+      "anomalies_count": 2,
+      "anomalies_sample": [
+        {
+          "pair_i": 125,
+          "reason": "diff_commit(0efd112bb62f566877750ad62ee828bff579b4e2 vs 4c5597c155bfbaf6491cf6b83479d241ae66940a)",
+          "v_idx": 197517,
+          "x_idx": 230147
+        },
+        {
+          "pair_i": 133,
+          "reason": "diff_commit(f9a70e79391f6d7c2a912d785239ee8effc1922d vs e6908bfe8e07f2b452e78e677da1b45b1c0f6829)",
+          "v_idx": 197796,
+          "x_idx": 187732
+        }
+      ],
+      "missing_from_unpaired_count": 1,
+      "missing_from_unpaired_idxs": [
+        187732
+      ]
+    }
+  },
+  "cross_split_overlap": {
+    "train_vs_valid": {
+      "exact": {
+        "overlap_count": 0,
+        "a_total": 175797,
+        "b_total": 23948,
+        "b_overlap_pct": 0.0
+      },
+      "func_hash": {
+        "overlap_count": 0,
+        "a_total": 175797,
+        "b_total": 23948,
+        "b_overlap_pct": 0.0
+      },
+      "ws_norm": {
+        "overlap_count": 0,
+        "a_total": 175797,
+        "b_total": 23948,
+        "b_overlap_pct": 0.0
+      },
+      "tok_norm": {
+        "overlap_count": 132,
+        "a_total": 175187,
+        "b_total": 23945,
+        "b_overlap_pct": 0.5513
+      },
+      "cve": {
+        "overlap_count": 93,
+        "a_total": 4377,
+        "b_total": 609,
+        "b_overlap_pct": 15.2709
+      },
+      "commit": {
+        "overlap_count": 13,
+        "a_total": 5363,
+        "b_total": 694,
+        "b_overlap_pct": 1.8732
+      },
+      "project": {
+        "overlap_count": 162,
+        "a_total": 631,
+        "b_total": 217,
+        "b_overlap_pct": 74.6544
+      }
+    },
+    "train_vs_test": {
+      "exact": {
+        "overlap_count": 0,
+        "a_total": 175797,
+        "b_total": 24788,
+        "b_overlap_pct": 0.0
+      },
+      "func_hash": {
+        "overlap_count": 0,
+        "a_total": 175797,
+        "b_total": 24788,
+        "b_overlap_pct": 0.0
+      },
+      "ws_norm": {
+        "overlap_count": 0,
+        "a_total": 175797,
+        "b_total": 24788,
+        "b_overlap_pct": 0.0
+      },
+      "tok_norm": {
+        "overlap_count": 31,
+        "a_total": 175187,
+        "b_total": 24781,
+        "b_overlap_pct": 0.1251
+      },
+      "cve": {
+        "overlap_count": 85,
+        "a_total": 4377,
+        "b_total": 564,
+        "b_overlap_pct": 15.0709
+      },
+      "commit": {
+        "overlap_count": 14,
+        "a_total": 5363,
+        "b_total": 686,
+        "b_overlap_pct": 2.0408
+      },
+      "project": {
+        "overlap_count": 146,
+        "a_total": 631,
+        "b_total": 220,
+        "b_overlap_pct": 66.3636
+      }
+    },
+    "valid_vs_test": {
+      "exact": {
+        "overlap_count": 0,
+        "a_total": 23948,
+        "b_total": 24788,
+        "b_overlap_pct": 0.0
+      },
+      "func_hash": {
+        "overlap_count": 0,
+        "a_total": 23948,
+        "b_total": 24788,
+        "b_overlap_pct": 0.0
+      },
+      "ws_norm": {
+        "overlap_count": 0,
+        "a_total": 23948,
+        "b_total": 24788,
+        "b_overlap_pct": 0.0
+      },
+      "tok_norm": {
+        "overlap_count": 12,
+        "a_total": 23945,
+        "b_total": 24781,
+        "b_overlap_pct": 0.0484
+      },
+      "cve": {
+        "overlap_count": 11,
+        "a_total": 609,
+        "b_total": 564,
+        "b_overlap_pct": 1.9504
+      },
+      "commit": {
+        "overlap_count": 0,
+        "a_total": 694,
+        "b_total": 686,
+        "b_overlap_pct": 0.0
+      },
+      "project": {
+        "overlap_count": 83,
+        "a_total": 217,
+        "b_total": 220,
+        "b_overlap_pct": 37.7273
+      }
+    },
+    "train_vs_test_paired_near_clone": {
+      "n_checked": 870,
+      "near_clone_ge_085": 127,
+      "near_clone_ge_090": 112,
+      "near_clone_ge_095": 69,
+      "exact_tok_100": 2,
+      "median_max_jacc": 0.0,
+      "p90_max_jacc": 0.9278
+    },
+    "train_vs_valid_paired_near_clone": {
+      "n_checked": 960,
+      "near_clone_ge_085": 136,
+      "near_clone_ge_090": 112,
+      "near_clone_ge_095": 73,
+      "exact_tok_100": 7,
+      "median_max_jacc": 0.0,
+      "p90_max_jacc": 0.9229
+    }
+  },
+  "diversevul_overlap": {
+    "path": "/mnt/sda/ubuntu/lkx/papers/paper_pvl/data/diversevul/test.parquet",
+    "sha256": "c4cffa76a6ac0253237ccf19d4c9bbe82485d4bf7c4d3c19d11f878e6ffd8aaf",
+    "bytes": 30729744,
+    "columns": [
+      "func",
+      "target",
+      "cwe",
+      "project",
+      "commit_id",
+      "hash",
+      "size",
+      "message"
+    ],
+    "n_rows": 33050,
+    "n_pos": 1931,
+    "vs_primevul_train_ws_norm": 12961,
+    "vs_primevul_valid_ws_norm": 2131,
+    "vs_primevul_test_ws_norm": 2237,
+    "vs_primevul_all_ws_norm": 17329,
+    "vs_primevul_all_tok_norm": 17616,
+    "commit_overlap_train": 2736,
+    "commit_overlap_valid": 424,
+    "commit_overlap_test": 405,
+    "cve_overlap_train": 0
+  }
+}
