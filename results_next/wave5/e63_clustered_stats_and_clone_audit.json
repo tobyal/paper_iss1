@@ -1,0 +1,2033 @@
+{
+  "overlap_summary": {
+    "total_pairs": 435,
+    "strict_clean_pairs": 343,
+    "near_clone_ge085_pairs": 70,
+    "cve_overlap_pairs": 46,
+    "commit_overlap_pairs": 4,
+    "top5_projects": [
+      [
+        "tensorflow",
+        72
+      ],
+      [
+        "linux",
+        57
+      ],
+      [
+        "vim",
+        38
+      ],
+      [
+        "gpac",
+        16
+      ],
+      [
+        "php-src",
+        11
+      ]
+    ]
+  },
+  "paired_clustered_and_clone_audit": {
+    "B0_unixcoder_official_seed42": {
+      "all_435": {
+        "P-RankHalf": 43.7931,
+        "P-RevRank": 38.3908,
+        "P-Tie": 35.6322,
+        "P-C@0.5": 0.2299,
+        "P-Net@0.5": 0.0
+      },
+      "strict_clean": {
+        "n": 343,
+        "P-RankHalf": 43.4402,
+        "P-RevRank": 40.8163,
+        "P-Tie": 31.4869,
+        "P-C@0.5": 0.2915,
+        "P-Net@0.5": 0.0
+      },
+      "near_clone_or_overlap": {
+        "n": 92,
+        "P-RankHalf": 45.1087,
+        "P-RevRank": 29.3478,
+        "P-Tie": 51.087,
+        "P-C@0.5": 0.0,
+        "P-Net@0.5": 0.0
+      },
+      "leave_top3_projects_out": {
+        "n": 268,
+        "P-RankHalf": 46.0821,
+        "P-C@0.5": 0.0
+      },
+      "project_macro_PRankHalf": 48.17,
+      "cve_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 43.79,
+          "ci_low": 39.93,
+          "ci_high": 47.66
+        },
+        "P-RevRank": {
+          "mean": 38.42,
+          "ci_low": 33.87,
+          "ci_high": 43.31
+        },
+        "P-C@0.5": {
+          "mean": 0.23,
+          "ci_low": 0.0,
+          "ci_high": 0.7
+        },
+        "P-Net@0.5": {
+          "mean": 0.01,
+          "ci_low": -0.68,
+          "ci_high": 0.68
+        }
+      },
+      "commit_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 43.74,
+          "ci_low": 40.02,
+          "ci_high": 47.5
+        },
+        "P-RevRank": {
+          "mean": 38.45,
+          "ci_low": 33.72,
+          "ci_high": 43.06
+        },
+        "P-C@0.5": {
+          "mean": 0.23,
+          "ci_low": 0.0,
+          "ci_high": 0.7
+        },
+        "P-Net@0.5": {
+          "mean": -0.02,
+          "ci_low": -0.69,
+          "ci_high": 0.68
+        }
+      }
+    },
+    "B0_unixcoder_official_seed43": {
+      "all_435": {
+        "P-RankHalf": 44.7126,
+        "P-RevRank": 37.7011,
+        "P-Tie": 35.1724,
+        "P-C@0.5": 0.0,
+        "P-Net@0.5": -0.2299
+      },
+      "strict_clean": {
+        "n": 343,
+        "P-RankHalf": 43.1487,
+        "P-RevRank": 41.3994,
+        "P-Tie": 30.9038,
+        "P-C@0.5": 0.0,
+        "P-Net@0.5": -0.2915
+      },
+      "near_clone_or_overlap": {
+        "n": 92,
+        "P-RankHalf": 50.5435,
+        "P-RevRank": 23.913,
+        "P-Tie": 51.087,
+        "P-C@0.5": 0.0,
+        "P-Net@0.5": 0.0
+      },
+      "leave_top3_projects_out": {
+        "n": 268,
+        "P-RankHalf": 45.3358,
+        "P-C@0.5": 0.0
+      },
+      "project_macro_PRankHalf": 46.72,
+      "cve_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 44.72,
+          "ci_low": 40.86,
+          "ci_high": 48.59
+        },
+        "P-RevRank": {
+          "mean": 37.74,
+          "ci_low": 32.87,
+          "ci_high": 42.42
+        },
+        "P-C@0.5": {
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "P-Net@0.5": {
+          "mean": -0.23,
+          "ci_low": -0.69,
+          "ci_high": 0.0
+        }
+      },
+      "commit_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 44.63,
+          "ci_low": 40.9,
+          "ci_high": 48.39
+        },
+        "P-RevRank": {
+          "mean": 37.79,
+          "ci_low": 32.95,
+          "ci_high": 42.53
+        },
+        "P-C@0.5": {
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "P-Net@0.5": {
+          "mean": -0.22,
+          "ci_low": -0.7,
+          "ci_high": 0.0
+        }
+      }
+    },
+    "B2_unixcoder_caclr_seed42": {
+      "all_435": {
+        "P-RankHalf": 45.1724,
+        "P-RevRank": 39.5402,
+        "P-Tie": 30.5747,
+        "P-C@0.5": 1.3793,
+        "P-Net@0.5": -1.1494
+      },
+      "strict_clean": {
+        "n": 343,
+        "P-RankHalf": 44.0233,
+        "P-RevRank": 42.8571,
+        "P-Tie": 26.2391,
+        "P-C@0.5": 1.4577,
+        "P-Net@0.5": -0.8746
+      },
+      "near_clone_or_overlap": {
+        "n": 92,
+        "P-RankHalf": 49.4565,
+        "P-RevRank": 27.1739,
+        "P-Tie": 46.7391,
+        "P-C@0.5": 1.087,
+        "P-Net@0.5": -2.1739
+      },
+      "leave_top3_projects_out": {
+        "n": 268,
+        "P-RankHalf": 43.097,
+        "P-C@0.5": 0.3731
+      },
+      "project_macro_PRankHalf": 45.7,
+      "cve_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 45.25,
+          "ci_low": 41.46,
+          "ci_high": 49.19
+        },
+        "P-RevRank": {
+          "mean": 39.49,
+          "ci_low": 34.79,
+          "ci_high": 43.99
+        },
+        "P-C@0.5": {
+          "mean": 1.38,
+          "ci_low": 0.45,
+          "ci_high": 2.54
+        },
+        "P-Net@0.5": {
+          "mean": -1.15,
+          "ci_low": -3.02,
+          "ci_high": 0.69
+        }
+      },
+      "commit_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 45.14,
+          "ci_low": 41.48,
+          "ci_high": 48.86
+        },
+        "P-RevRank": {
+          "mean": 39.59,
+          "ci_low": 35.17,
+          "ci_high": 44.08
+        },
+        "P-C@0.5": {
+          "mean": 1.39,
+          "ci_low": 0.45,
+          "ci_high": 2.54
+        },
+        "P-Net@0.5": {
+          "mean": -1.15,
+          "ci_low": -3.0,
+          "ci_high": 0.68
+        }
+      }
+    },
+    "B3_graphcodebert_official_seed42": {
+      "all_435": {
+        "P-RankHalf": 45.0575,
+        "P-RevRank": 34.7126,
+        "P-Tie": 40.4598,
+        "P-C@0.5": 0.4598,
+        "P-Net@0.5": 0.4598
+      },
+      "strict_clean": {
+        "n": 343,
+        "P-RankHalf": 43.8776,
+        "P-RevRank": 37.6093,
+        "P-Tie": 37.0262,
+        "P-C@0.5": 0.2915,
+        "P-Net@0.5": 0.2915
+      },
+      "near_clone_or_overlap": {
+        "n": 92,
+        "P-RankHalf": 49.4565,
+        "P-RevRank": 23.913,
+        "P-Tie": 53.2609,
+        "P-C@0.5": 1.087,
+        "P-Net@0.5": 1.087
+      },
+      "leave_top3_projects_out": {
+        "n": 268,
+        "P-RankHalf": 42.5373,
+        "P-C@0.5": 0.0
+      },
+      "project_macro_PRankHalf": 41.51,
+      "cve_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 45.13,
+          "ci_low": 41.31,
+          "ci_high": 48.85
+        },
+        "P-RevRank": {
+          "mean": 34.67,
+          "ci_low": 30.11,
+          "ci_high": 39.58
+        },
+        "P-C@0.5": {
+          "mean": 0.45,
+          "ci_low": 0.0,
+          "ci_high": 1.15
+        },
+        "P-Net@0.5": {
+          "mean": 0.45,
+          "ci_low": 0.0,
+          "ci_high": 1.15
+        }
+      },
+      "commit_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 45.02,
+          "ci_low": 41.55,
+          "ci_high": 48.74
+        },
+        "P-RevRank": {
+          "mean": 34.77,
+          "ci_low": 30.18,
+          "ci_high": 39.39
+        },
+        "P-C@0.5": {
+          "mean": 0.45,
+          "ci_low": 0.0,
+          "ci_high": 1.16
+        },
+        "P-Net@0.5": {
+          "mean": 0.45,
+          "ci_low": 0.0,
+          "ci_high": 1.16
+        }
+      }
+    },
+    "T1_surf_1024x3_seed42": {
+      "all_435": {
+        "P-RankHalf": 38.7356,
+        "P-RevRank": 55.4023,
+        "P-Tie": 11.7241,
+        "P-C@0.5": 0.4598,
+        "P-Net@0.5": -0.9195
+      },
+      "strict_clean": {
+        "n": 343,
+        "P-RankHalf": 37.3178,
+        "P-RevRank": 57.7259,
+        "P-Tie": 9.9125,
+        "P-C@0.5": 0.5831,
+        "P-Net@0.5": -0.8746
+      },
+      "near_clone_or_overlap": {
+        "n": 92,
+        "P-RankHalf": 44.0217,
+        "P-RevRank": 46.7391,
+        "P-Tie": 18.4783,
+        "P-C@0.5": 0.0,
+        "P-Net@0.5": -1.087
+      },
+      "leave_top3_projects_out": {
+        "n": 268,
+        "P-RankHalf": 38.9925,
+        "P-C@0.5": 0.7463
+      },
+      "project_macro_PRankHalf": 39.68,
+      "cve_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 38.75,
+          "ci_low": 34.3,
+          "ci_high": 43.58
+        },
+        "P-RevRank": {
+          "mean": 55.4,
+          "ci_low": 50.23,
+          "ci_high": 60.14
+        },
+        "P-C@0.5": {
+          "mean": 0.45,
+          "ci_low": 0.0,
+          "ci_high": 1.16
+        },
+        "P-Net@0.5": {
+          "mean": -0.94,
+          "ci_low": -2.5,
+          "ci_high": 0.46
+        }
+      },
+      "commit_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 38.66,
+          "ci_low": 34.18,
+          "ci_high": 43.0
+        },
+        "P-RevRank": {
+          "mean": 55.49,
+          "ci_low": 50.7,
+          "ci_high": 60.14
+        },
+        "P-C@0.5": {
+          "mean": 0.45,
+          "ci_low": 0.0,
+          "ci_high": 1.15
+        },
+        "P-Net@0.5": {
+          "mean": -0.93,
+          "ci_low": -2.3,
+          "ci_high": 0.23
+        }
+      }
+    },
+    "M1_unixcoder_1024_full_auxdiff_pair_seed42": {
+      "all_435": {
+        "P-RankHalf": 49.3103,
+        "P-RevRank": 41.3793,
+        "P-Tie": 18.6207,
+        "P-C@0.5": 1.1494,
+        "P-Net@0.5": 0.0
+      },
+      "strict_clean": {
+        "n": 343,
+        "P-RankHalf": 48.3965,
+        "P-RevRank": 44.0233,
+        "P-Tie": 15.1603,
+        "P-C@0.5": 1.4577,
+        "P-Net@0.5": 0.0
+      },
+      "near_clone_or_overlap": {
+        "n": 92,
+        "P-RankHalf": 52.7174,
+        "P-RevRank": 31.5217,
+        "P-Tie": 31.5217,
+        "P-C@0.5": 0.0,
+        "P-Net@0.5": 0.0
+      },
+      "leave_top3_projects_out": {
+        "n": 268,
+        "P-RankHalf": 50.1866,
+        "P-C@0.5": 0.3731
+      },
+      "project_macro_PRankHalf": 45.27,
+      "cve_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 49.25,
+          "ci_low": 45.15,
+          "ci_high": 53.51
+        },
+        "P-RevRank": {
+          "mean": 41.46,
+          "ci_low": 36.84,
+          "ci_high": 46.28
+        },
+        "P-C@0.5": {
+          "mean": 1.15,
+          "ci_low": 0.23,
+          "ci_high": 2.27
+        },
+        "P-Net@0.5": {
+          "mean": 0.01,
+          "ci_low": -1.39,
+          "ci_high": 1.39
+        }
+      },
+      "commit_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 49.28,
+          "ci_low": 44.86,
+          "ci_high": 53.71
+        },
+        "P-RevRank": {
+          "mean": 41.43,
+          "ci_low": 36.72,
+          "ci_high": 46.21
+        },
+        "P-C@0.5": {
+          "mean": 1.15,
+          "ci_low": 0.23,
+          "ci_high": 2.29
+        },
+        "P-Net@0.5": {
+          "mean": 0.02,
+          "ci_low": -1.38,
+          "ci_high": 1.39
+        }
+      }
+    },
+    "H5_wade_1024x5_seed42": {
+      "all_435": {
+        "P-RankHalf": 66.2069,
+        "P-RevRank": 32.1839,
+        "P-Tie": 3.2184,
+        "P-C@0.5": 9.6552,
+        "P-Net@0.5": 8.5057
+      },
+      "strict_clean": {
+        "n": 343,
+        "P-RankHalf": 68.6589,
+        "P-RevRank": 30.3207,
+        "P-Tie": 2.0408,
+        "P-C@0.5": 10.4956,
+        "P-Net@0.5": 9.3294
+      },
+      "near_clone_or_overlap": {
+        "n": 92,
+        "P-RankHalf": 57.0652,
+        "P-RevRank": 39.1304,
+        "P-Tie": 7.6087,
+        "P-C@0.5": 6.5217,
+        "P-Net@0.5": 5.4348
+      },
+      "leave_top3_projects_out": {
+        "n": 268,
+        "P-RankHalf": 66.0448,
+        "P-C@0.5": 10.4478
+      },
+      "project_macro_PRankHalf": 62.98,
+      "cve_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 66.16,
+          "ci_low": 61.87,
+          "ci_high": 70.47
+        },
+        "P-RevRank": {
+          "mean": 32.23,
+          "ci_low": 27.92,
+          "ci_high": 36.57
+        },
+        "P-C@0.5": {
+          "mean": 9.65,
+          "ci_low": 6.93,
+          "ci_high": 12.59
+        },
+        "P-Net@0.5": {
+          "mean": 8.5,
+          "ci_low": 5.58,
+          "ci_high": 11.7
+        }
+      },
+      "commit_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 66.24,
+          "ci_low": 61.99,
+          "ci_high": 70.53
+        },
+        "P-RevRank": {
+          "mean": 32.16,
+          "ci_low": 27.85,
+          "ci_high": 36.55
+        },
+        "P-C@0.5": {
+          "mean": 9.66,
+          "ci_low": 6.94,
+          "ci_high": 12.59
+        },
+        "P-Net@0.5": {
+          "mean": 8.51,
+          "ci_low": 5.49,
+          "ci_high": 11.67
+        }
+      }
+    },
+    "H5_wade_1024x5_seed43": {
+      "all_435": {
+        "P-RankHalf": 67.3563,
+        "P-RevRank": 31.0345,
+        "P-Tie": 3.2184,
+        "P-C@0.5": 12.6437,
+        "P-Net@0.5": 8.7356
+      },
+      "strict_clean": {
+        "n": 343,
+        "P-RankHalf": 69.242,
+        "P-RevRank": 29.7376,
+        "P-Tie": 2.0408,
+        "P-C@0.5": 14.2857,
+        "P-Net@0.5": 10.7872
+      },
+      "near_clone_or_overlap": {
+        "n": 92,
+        "P-RankHalf": 60.3261,
+        "P-RevRank": 35.8696,
+        "P-Tie": 7.6087,
+        "P-C@0.5": 6.5217,
+        "P-Net@0.5": 1.087
+      },
+      "leave_top3_projects_out": {
+        "n": 268,
+        "P-RankHalf": 66.791,
+        "P-C@0.5": 12.6866
+      },
+      "project_macro_PRankHalf": 66.42,
+      "cve_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 67.34,
+          "ci_low": 62.76,
+          "ci_high": 71.61
+        },
+        "P-RevRank": {
+          "mean": 31.05,
+          "ci_low": 26.67,
+          "ci_high": 35.65
+        },
+        "P-C@0.5": {
+          "mean": 12.59,
+          "ci_low": 9.53,
+          "ci_high": 15.75
+        },
+        "P-Net@0.5": {
+          "mean": 8.64,
+          "ci_low": 4.91,
+          "ci_high": 12.47
+        }
+      },
+      "commit_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 67.42,
+          "ci_low": 63.19,
+          "ci_high": 71.69
+        },
+        "P-RevRank": {
+          "mean": 30.97,
+          "ci_low": 26.67,
+          "ci_high": 35.31
+        },
+        "P-C@0.5": {
+          "mean": 12.68,
+          "ci_low": 9.61,
+          "ci_high": 15.79
+        },
+        "P-Net@0.5": {
+          "mean": 8.8,
+          "ci_low": 5.05,
+          "ci_high": 12.53
+        }
+      }
+    },
+    "H5_wade_1024x5_seed44": {
+      "all_435": {
+        "P-RankHalf": 62.2989,
+        "P-RevRank": 36.092,
+        "P-Tie": 3.2184,
+        "P-C@0.5": 11.7241,
+        "P-Net@0.5": 9.6552
+      },
+      "strict_clean": {
+        "n": 343,
+        "P-RankHalf": 63.4111,
+        "P-RevRank": 35.5685,
+        "P-Tie": 2.0408,
+        "P-C@0.5": 12.2449,
+        "P-Net@0.5": 10.7872
+      },
+      "near_clone_or_overlap": {
+        "n": 92,
+        "P-RankHalf": 58.1522,
+        "P-RevRank": 38.0435,
+        "P-Tie": 7.6087,
+        "P-C@0.5": 9.7826,
+        "P-Net@0.5": 5.4348
+      },
+      "leave_top3_projects_out": {
+        "n": 268,
+        "P-RankHalf": 63.806,
+        "P-C@0.5": 11.9403
+      },
+      "project_macro_PRankHalf": 63.91,
+      "cve_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 62.27,
+          "ci_low": 57.57,
+          "ci_high": 66.9
+        },
+        "P-RevRank": {
+          "mean": 36.13,
+          "ci_low": 31.43,
+          "ci_high": 40.78
+        },
+        "P-C@0.5": {
+          "mean": 11.77,
+          "ci_low": 8.92,
+          "ci_high": 14.82
+        },
+        "P-Net@0.5": {
+          "mean": 9.69,
+          "ci_low": 6.39,
+          "ci_high": 13.01
+        }
+      },
+      "commit_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 62.32,
+          "ci_low": 57.74,
+          "ci_high": 66.74
+        },
+        "P-RevRank": {
+          "mean": 36.08,
+          "ci_low": 31.48,
+          "ci_high": 40.65
+        },
+        "P-C@0.5": {
+          "mean": 11.77,
+          "ci_low": 9.01,
+          "ci_high": 14.77
+        },
+        "P-Net@0.5": {
+          "mean": 9.7,
+          "ci_low": 6.45,
+          "ci_high": 12.96
+        }
+      }
+    },
+    "G1_gcb_wade_512x6_seed42": {
+      "all_435": {
+        "P-RankHalf": 62.4138,
+        "P-RevRank": 33.3333,
+        "P-Tie": 8.5057,
+        "P-C@0.5": 11.7241,
+        "P-Net@0.5": 10.3448
+      },
+      "strict_clean": {
+        "n": 343,
+        "P-RankHalf": 64.4315,
+        "P-RevRank": 32.6531,
+        "P-Tie": 5.8309,
+        "P-C@0.5": 13.4111,
+        "P-Net@0.5": 12.2449
+      },
+      "near_clone_or_overlap": {
+        "n": 92,
+        "P-RankHalf": 54.8913,
+        "P-RevRank": 35.8696,
+        "P-Tie": 18.4783,
+        "P-C@0.5": 5.4348,
+        "P-Net@0.5": 3.2609
+      },
+      "leave_top3_projects_out": {
+        "n": 268,
+        "P-RankHalf": 61.3806,
+        "P-C@0.5": 11.9403
+      },
+      "project_macro_PRankHalf": 60.14,
+      "cve_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 62.46,
+          "ci_low": 58.03,
+          "ci_high": 66.43
+        },
+        "P-RevRank": {
+          "mean": 33.29,
+          "ci_low": 29.11,
+          "ci_high": 37.86
+        },
+        "P-C@0.5": {
+          "mean": 11.8,
+          "ci_low": 8.84,
+          "ci_high": 14.96
+        },
+        "P-Net@0.5": {
+          "mean": 10.42,
+          "ci_low": 7.33,
+          "ci_high": 13.8
+        }
+      },
+      "commit_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 62.35,
+          "ci_low": 58.07,
+          "ci_high": 66.48
+        },
+        "P-RevRank": {
+          "mean": 33.41,
+          "ci_low": 29.19,
+          "ci_high": 37.78
+        },
+        "P-C@0.5": {
+          "mean": 11.68,
+          "ci_low": 8.82,
+          "ci_high": 14.75
+        },
+        "P-Net@0.5": {
+          "mean": 10.32,
+          "ci_low": 7.32,
+          "ci_high": 13.46
+        }
+      }
+    },
+    "V1_cas_wade_hard12_seed42": {
+      "all_435": {
+        "P-RankHalf": 60.6897,
+        "P-RevRank": 37.7011,
+        "P-Tie": 3.2184,
+        "P-C@0.5": 2.7586,
+        "P-Net@0.5": 1.3793
+      },
+      "strict_clean": {
+        "n": 343,
+        "P-RankHalf": 60.7872,
+        "P-RevRank": 38.1924,
+        "P-Tie": 2.0408,
+        "P-C@0.5": 2.6239,
+        "P-Net@0.5": 1.1662
+      },
+      "near_clone_or_overlap": {
+        "n": 92,
+        "P-RankHalf": 60.3261,
+        "P-RevRank": 35.8696,
+        "P-Tie": 7.6087,
+        "P-C@0.5": 3.2609,
+        "P-Net@0.5": 2.1739
+      },
+      "leave_top3_projects_out": {
+        "n": 268,
+        "P-RankHalf": 61.5672,
+        "P-C@0.5": 2.9851
+      },
+      "project_macro_PRankHalf": 60.57,
+      "cve_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 60.77,
+          "ci_low": 56.15,
+          "ci_high": 65.19
+        },
+        "P-RevRank": {
+          "mean": 37.63,
+          "ci_low": 33.18,
+          "ci_high": 42.21
+        },
+        "P-C@0.5": {
+          "mean": 2.79,
+          "ci_low": 1.36,
+          "ci_high": 4.61
+        },
+        "P-Net@0.5": {
+          "mean": 1.43,
+          "ci_low": -0.46,
+          "ci_high": 3.46
+        }
+      },
+      "commit_clustered_CI95": {
+        "P-RankHalf": {
+          "mean": 60.74,
+          "ci_low": 56.26,
+          "ci_high": 65.29
+        },
+        "P-RevRank": {
+          "mean": 37.65,
+          "ci_low": 33.02,
+          "ci_high": 42.13
+        },
+        "P-C@0.5": {
+          "mean": 2.77,
+          "ci_low": 1.37,
+          "ci_high": 4.41
+        },
+        "P-Net@0.5": {
+          "mean": 1.4,
+          "ci_low": -0.46,
+          "ci_high": 3.39
+        }
+      }
+    }
+  },
+  "pairwise_statistical_tests": {
+    "T1_surf_1024x3_seed42__vs__B0_unixcoder_official_seed42": {
+      "cve_clustered_delta": {
+        "P-RankHalf": {
+          "delta_mean": -5.042,
+          "ci_low": -10.069,
+          "ci_high": 0.116,
+          "p_boot": 0.062
+        },
+        "P-C@0.5": {
+          "delta_mean": 0.221,
+          "ci_low": -0.468,
+          "ci_high": 1.111,
+          "p_boot": 0.792
+        },
+        "P-Net@0.5": {
+          "delta_mean": -0.949,
+          "ci_low": -2.667,
+          "ci_high": 0.466,
+          "p_boot": 0.275
+        }
+      },
+      "mcnemar_strict_dir": {
+        "n_a_only": 89,
+        "n_b_only": 59,
+        "p_exact": 0.016841
+      },
+      "mcnemar_PC05": {
+        "n_a_only": 2,
+        "n_b_only": 1,
+        "p_exact": 1.0
+      },
+      "mcnemar_strict_dir_holm_p": 0.033682
+    },
+    "H5_wade_1024x5_seed42__vs__B0_unixcoder_official_seed42": {
+      "cve_clustered_delta": {
+        "P-RankHalf": {
+          "delta_mean": 22.373,
+          "ci_low": 16.437,
+          "ci_high": 28.671,
+          "p_boot": 0.0
+        },
+        "P-C@0.5": {
+          "delta_mean": 9.415,
+          "ci_low": 6.621,
+          "ci_high": 12.412,
+          "p_boot": 0.0
+        },
+        "P-Net@0.5": {
+          "delta_mean": 8.486,
+          "ci_low": 5.492,
+          "ci_high": 11.697,
+          "p_boot": 0.0
+        }
+      },
+      "mcnemar_strict_dir": {
+        "n_a_only": 206,
+        "n_b_only": 38,
+        "p_exact": 0.0
+      },
+      "mcnemar_PC05": {
+        "n_a_only": 42,
+        "n_b_only": 1,
+        "p_exact": 0.0
+      },
+      "mcnemar_strict_dir_holm_p": 0.0
+    },
+    "H5_wade_1024x5_seed42__vs__T1_surf_1024x3_seed42": {
+      "cve_clustered_delta": {
+        "P-RankHalf": {
+          "delta_mean": 27.415,
+          "ci_low": 20.533,
+          "ci_high": 34.127,
+          "p_boot": 0.0
+        },
+        "P-C@0.5": {
+          "delta_mean": 9.194,
+          "ci_low": 6.496,
+          "ci_high": 12.149,
+          "p_boot": 0.0
+        },
+        "P-Net@0.5": {
+          "delta_mean": 9.435,
+          "ci_low": 6.235,
+          "ci_high": 13.014,
+          "p_boot": 0.0
+        }
+      },
+      "mcnemar_strict_dir": {
+        "n_a_only": 192,
+        "n_b_only": 54,
+        "p_exact": 0.0
+      },
+      "mcnemar_PC05": {
+        "n_a_only": 41,
+        "n_b_only": 1,
+        "p_exact": 0.0
+      },
+      "mcnemar_strict_dir_holm_p": 0.0
+    },
+    "H5_wade_1024x5_seed42__vs__M1_unixcoder_1024_full_auxdiff_pair_seed42": {
+      "cve_clustered_delta": {
+        "P-RankHalf": {
+          "delta_mean": 16.914,
+          "ci_low": 10.934,
+          "ci_high": 23.191,
+          "p_boot": 0.0
+        },
+        "P-C@0.5": {
+          "delta_mean": 8.496,
+          "ci_low": 5.556,
+          "ci_high": 11.71,
+          "p_boot": 0.0
+        },
+        "P-Net@0.5": {
+          "delta_mean": 8.489,
+          "ci_low": 5.152,
+          "ci_high": 12.019,
+          "p_boot": 0.0
+        }
+      },
+      "mcnemar_strict_dir": {
+        "n_a_only": 162,
+        "n_b_only": 55,
+        "p_exact": 0.0
+      },
+      "mcnemar_PC05": {
+        "n_a_only": 42,
+        "n_b_only": 5,
+        "p_exact": 0.0
+      },
+      "mcnemar_strict_dir_holm_p": 0.0
+    },
+    "G1_gcb_wade_512x6_seed42__vs__B3_graphcodebert_official_seed42": {
+      "cve_clustered_delta": {
+        "P-RankHalf": {
+          "delta_mean": 17.329,
+          "ci_low": 11.609,
+          "ci_high": 22.728,
+          "p_boot": 0.0
+        },
+        "P-C@0.5": {
+          "delta_mean": 11.342,
+          "ci_low": 8.39,
+          "ci_high": 14.48,
+          "p_boot": 0.0
+        },
+        "P-Net@0.5": {
+          "delta_mean": 9.97,
+          "ci_low": 6.959,
+          "ci_high": 13.226,
+          "p_boot": 0.0
+        }
+      },
+      "mcnemar_strict_dir": {
+        "n_a_only": 186,
+        "n_b_only": 41,
+        "p_exact": 0.0
+      },
+      "mcnemar_PC05": {
+        "n_a_only": 50,
+        "n_b_only": 1,
+        "p_exact": 0.0
+      },
+      "mcnemar_strict_dir_holm_p": 0.0
+    },
+    "V1_cas_wade_hard12_seed42__vs__T1_surf_1024x3_seed42": {
+      "cve_clustered_delta": {
+        "P-RankHalf": {
+          "delta_mean": 22.018,
+          "ci_low": 15.603,
+          "ci_high": 28.733,
+          "p_boot": 0.0
+        },
+        "P-C@0.5": {
+          "delta_mean": 2.341,
+          "ci_low": 0.69,
+          "ci_high": 4.197,
+          "p_boot": 0.006
+        },
+        "P-Net@0.5": {
+          "delta_mean": 2.367,
+          "ci_low": -0.229,
+          "ci_high": 5.192,
+          "p_boot": 0.087
+        }
+      },
+      "mcnemar_strict_dir": {
+        "n_a_only": 171,
+        "n_b_only": 57,
+        "p_exact": 0.0
+      },
+      "mcnemar_PC05": {
+        "n_a_only": 12,
+        "n_b_only": 2,
+        "p_exact": 0.012939
+      },
+      "mcnemar_strict_dir_holm_p": 0.0
+    },
+    "V1_cas_wade_hard12_seed42__vs__H5_wade_1024x5_seed42": {
+      "cve_clustered_delta": {
+        "P-RankHalf": {
+          "delta_mean": -5.397,
+          "ci_low": -11.364,
+          "ci_high": 0.452,
+          "p_boot": 0.073
+        },
+        "P-C@0.5": {
+          "delta_mean": -6.852,
+          "ci_low": -10.023,
+          "ci_high": -3.899,
+          "p_boot": 0.0
+        },
+        "P-Net@0.5": {
+          "delta_mean": -7.068,
+          "ci_low": -10.588,
+          "ci_high": -3.846,
+          "p_boot": 0.0
+        }
+      },
+      "mcnemar_strict_dir": {
+        "n_a_only": 72,
+        "n_b_only": 96,
+        "p_exact": 0.075669
+      },
+      "mcnemar_PC05": {
+        "n_a_only": 6,
+        "n_b_only": 36,
+        "p_exact": 3e-06
+      },
+      "mcnemar_strict_dir_holm_p": 0.075669
+    }
+  },
+  "global_stratified_CIs": {
+    "B0_unixcoder_official_seed42": {
+      "point": {
+        "n": 24788,
+        "n_pos": 549,
+        "ROC-AUC": 82.9958,
+        "AP": 14.2064,
+        "pAUC@0.5%": 5.8785,
+        "VD-S@ROC0.5%": 89.4353,
+        "FPR@ROC0.5%": 0.4992,
+        "thr_vds_roc05": 0.4363818365677061,
+        "VD-S@ROC1.0%": 83.4244,
+        "at_0.5": {
+          "thr": 0.5,
+          "TP": 38,
+          "FN": 511,
+          "FP": 73,
+          "TN": 24166,
+          "FPR": 0.3012,
+          "FNR": 93.0783,
+          "Prec": 34.2342,
+          "Rec": 6.9217,
+          "F1": 11.5152,
+          "Acc": 97.644,
+          "MCC": 14.5924
+        },
+        "at_val_f1_thr": {
+          "thr": 0.20946968133032529,
+          "TP": 124,
+          "FN": 425,
+          "FP": 472,
+          "TN": 23767,
+          "FPR": 1.9473,
+          "FNR": 77.4135,
+          "Prec": 20.8054,
+          "Rec": 22.5865,
+          "F1": 21.6594,
+          "Acc": 96.3813,
+          "MCC": 19.828
+        },
+        "at_val_vds_thr": {
+          "thr": 0.4711015787372864,
+          "TP": 51,
+          "FN": 498,
+          "FP": 94,
+          "TN": 24145,
+          "FPR": 0.3878,
+          "FNR": 90.7104,
+          "Prec": 35.1724,
+          "Rec": 9.2896,
+          "F1": 14.6974,
+          "Acc": 97.6117,
+          "MCC": 17.1787
+        }
+      },
+      "strat_boot_CI95": {
+        "ROC-AUC": {
+          "mean": 82.977,
+          "ci_low": 81.192,
+          "ci_high": 84.559
+        },
+        "AP": {
+          "mean": 14.389,
+          "ci_low": 12.033,
+          "ci_high": 17.019
+        },
+        "pAUC@0.5%": {
+          "mean": 5.892,
+          "ci_low": 4.095,
+          "ci_high": 7.81
+        },
+        "VD-S@ROC0.5%": {
+          "mean": 89.526,
+          "ci_low": 86.703,
+          "ci_high": 92.172
+        },
+        "F1@val_f1": {
+          "mean": 21.607,
+          "ci_low": 18.45,
+          "ci_high": 24.766
+        },
+        "FNR@val_vds": {
+          "mean": 90.655,
+          "ci_low": 88.342,
+          "ci_high": 93.078
+        },
+        "FPR@val_vds": {
+          "mean": 0.391,
+          "ci_low": 0.314,
+          "ci_high": 0.474
+        }
+      }
+    },
+    "B0_unixcoder_official_seed43": {
+      "point": {
+        "n": 24788,
+        "n_pos": 549,
+        "ROC-AUC": 83.1631,
+        "AP": 14.2669,
+        "pAUC@0.5%": 5.6765,
+        "VD-S@ROC0.5%": 89.2532,
+        "FPR@ROC0.5%": 0.4951,
+        "thr_vds_roc05": 0.45447215866165336,
+        "VD-S@ROC1.0%": 84.153,
+        "at_0.5": {
+          "thr": 0.5,
+          "TP": 42,
+          "FN": 507,
+          "FP": 78,
+          "TN": 24161,
+          "FPR": 0.3218,
+          "FNR": 92.3497,
+          "Prec": 35.0,
+          "Rec": 7.6503,
+          "F1": 12.5561,
+          "Acc": 97.64,
+          "MCC": 15.5382
+        },
+        "at_val_f1_thr": {
+          "thr": 0.1285251389364931,
+          "TP": 158,
+          "FN": 391,
+          "FP": 705,
+          "TN": 23534,
+          "FPR": 2.9085,
+          "FNR": 71.2204,
+          "Prec": 18.3082,
+          "Rec": 28.7796,
+          "F1": 22.3796,
+          "Acc": 95.5785,
+          "MCC": 20.7695
+        },
+        "at_val_vds_thr": {
+          "thr": 0.47779781278905337,
+          "TP": 55,
+          "FN": 494,
+          "FP": 104,
+          "TN": 24135,
+          "FPR": 0.4291,
+          "FNR": 89.9818,
+          "Prec": 34.5912,
+          "Rec": 10.0182,
+          "F1": 15.5367,
+          "Acc": 97.5875,
+          "MCC": 17.6767
+        }
+      },
+      "strat_boot_CI95": {
+        "ROC-AUC": {
+          "mean": 83.146,
+          "ci_low": 81.477,
+          "ci_high": 84.734
+        },
+        "AP": {
+          "mean": 14.475,
+          "ci_low": 12.247,
+          "ci_high": 17.11
+        },
+        "pAUC@0.5%": {
+          "mean": 5.75,
+          "ci_low": 3.98,
+          "ci_high": 7.851
+        },
+        "VD-S@ROC0.5%": {
+          "mean": 88.567,
+          "ci_low": 84.882,
+          "ci_high": 91.626
+        },
+        "F1@val_f1": {
+          "mean": 22.311,
+          "ci_low": 19.543,
+          "ci_high": 25.159
+        },
+        "FNR@val_vds": {
+          "mean": 89.953,
+          "ci_low": 87.427,
+          "ci_high": 92.35
+        },
+        "FPR@val_vds": {
+          "mean": 0.43,
+          "ci_low": 0.342,
+          "ci_high": 0.516
+        }
+      }
+    },
+    "B2_unixcoder_caclr_seed42": {
+      "point": {
+        "n": 24788,
+        "n_pos": 549,
+        "ROC-AUC": 84.1609,
+        "AP": 13.3231,
+        "pAUC@0.5%": 4.6518,
+        "VD-S@ROC0.5%": 92.1676,
+        "FPR@ROC0.5%": 0.4951,
+        "thr_vds_roc05": 0.6926419831347361,
+        "VD-S@ROC1.0%": 86.1566,
+        "at_0.5": {
+          "thr": 0.5,
+          "TP": 102,
+          "FN": 447,
+          "FP": 425,
+          "TN": 23814,
+          "FPR": 1.7534,
+          "FNR": 81.4208,
+          "Prec": 19.3548,
+          "Rec": 18.5792,
+          "F1": 18.9591,
+          "Acc": 96.4822,
+          "MCC": 17.1657
+        },
+        "at_val_f1_thr": {
+          "thr": 0.41253015158488726,
+          "TP": 136,
+          "FN": 413,
+          "FP": 636,
+          "TN": 23603,
+          "FPR": 2.6239,
+          "FNR": 75.2277,
+          "Prec": 17.6166,
+          "Rec": 24.7723,
+          "F1": 20.5905,
+          "Acc": 95.7681,
+          "MCC": 18.7641
+        },
+        "at_val_vds_thr": {
+          "thr": 0.6749081281133934,
+          "TP": 51,
+          "FN": 498,
+          "FP": 138,
+          "TN": 24101,
+          "FPR": 0.5693,
+          "FNR": 90.7104,
+          "Prec": 26.9841,
+          "Rec": 9.2896,
+          "F1": 13.8211,
+          "Acc": 97.4342,
+          "MCC": 14.7531
+        }
+      },
+      "strat_boot_CI95": {
+        "ROC-AUC": {
+          "mean": 84.153,
+          "ci_low": 82.566,
+          "ci_high": 85.639
+        },
+        "AP": {
+          "mean": 13.516,
+          "ci_low": 11.502,
+          "ci_high": 16.052
+        },
+        "pAUC@0.5%": {
+          "mean": 4.667,
+          "ci_low": 3.166,
+          "ci_high": 6.408
+        },
+        "VD-S@ROC0.5%": {
+          "mean": 92.025,
+          "ci_low": 89.071,
+          "ci_high": 94.353
+        },
+        "F1@val_f1": {
+          "mean": 20.542,
+          "ci_low": 17.683,
+          "ci_high": 23.425
+        },
+        "FNR@val_vds": {
+          "mean": 90.73,
+          "ci_low": 88.16,
+          "ci_high": 93.078
+        },
+        "FPR@val_vds": {
+          "mean": 0.573,
+          "ci_low": 0.47,
+          "ci_high": 0.672
+        }
+      }
+    },
+    "B3_graphcodebert_official_seed42": {
+      "point": {
+        "n": 24788,
+        "n_pos": 549,
+        "ROC-AUC": 84.4434,
+        "AP": 14.5868,
+        "pAUC@0.5%": 6.1304,
+        "VD-S@ROC0.5%": 90.7104,
+        "FPR@ROC0.5%": 0.4992,
+        "thr_vds_roc05": 0.37570646643200795,
+        "VD-S@ROC1.0%": 85.2459,
+        "at_0.5": {
+          "thr": 0.5,
+          "TP": 15,
+          "FN": 534,
+          "FP": 22,
+          "TN": 24217,
+          "FPR": 0.0908,
+          "FNR": 97.2678,
+          "Prec": 40.5405,
+          "Rec": 2.7322,
+          "F1": 5.1195,
+          "Acc": 97.757,
+          "MCC": 10.0692
+        },
+        "at_val_f1_thr": {
+          "thr": 0.13117322376181564,
+          "TP": 169,
+          "FN": 380,
+          "FP": 987,
+          "TN": 23252,
+          "FPR": 4.072,
+          "FNR": 69.2168,
+          "Prec": 14.6194,
+          "Rec": 30.7832,
+          "F1": 19.824,
+          "Acc": 94.4852,
+          "MCC": 18.6427
+        },
+        "at_val_vds_thr": {
+          "thr": 0.3702253925955866,
+          "TP": 56,
+          "FN": 493,
+          "FP": 133,
+          "TN": 24106,
+          "FPR": 0.5487,
+          "FNR": 89.7996,
+          "Prec": 29.6296,
+          "Rec": 10.2004,
+          "F1": 15.1762,
+          "Acc": 97.4746,
+          "MCC": 16.3289
+        }
+      },
+      "strat_boot_CI95": {
+        "ROC-AUC": {
+          "mean": 84.441,
+          "ci_low": 82.819,
+          "ci_high": 85.827
+        },
+        "AP": {
+          "mean": 14.779,
+          "ci_low": 12.284,
+          "ci_high": 17.555
+        },
+        "pAUC@0.5%": {
+          "mean": 6.137,
+          "ci_low": 4.313,
+          "ci_high": 8.148
+        },
+        "VD-S@ROC0.5%": {
+          "mean": 90.695,
+          "ci_low": 87.974,
+          "ci_high": 93.078
+        },
+        "F1@val_f1": {
+          "mean": 19.819,
+          "ci_low": 17.521,
+          "ci_high": 22.249
+        },
+        "FNR@val_vds": {
+          "mean": 89.799,
+          "ci_low": 87.432,
+          "ci_high": 92.168
+        },
+        "FPR@val_vds": {
+          "mean": 0.553,
+          "ci_low": 0.458,
+          "ci_high": 0.652
+        }
+      }
+    },
+    "T1_surf_1024x3_seed42": {
+      "point": {
+        "n": 24788,
+        "n_pos": 549,
+        "ROC-AUC": 85.0549,
+        "AP": 15.8871,
+        "pAUC@0.5%": 5.105,
+        "VD-S@ROC0.5%": 90.5282,
+        "FPR@ROC0.5%": 0.4951,
+        "thr_vds_roc05": 0.5921950051775454,
+        "VD-S@ROC1.0%": 83.4244,
+        "at_0.5": {
+          "thr": 0.5,
+          "TP": 96,
+          "FN": 453,
+          "FP": 273,
+          "TN": 23966,
+          "FPR": 1.1263,
+          "FNR": 82.5137,
+          "Prec": 26.0163,
+          "Rec": 17.4863,
+          "F1": 20.915,
+          "Acc": 97.0712,
+          "MCC": 19.8816
+        },
+        "at_val_f1_thr": {
+          "thr": 0.29017562235469585,
+          "TP": 202,
+          "FN": 347,
+          "FP": 878,
+          "TN": 23361,
+          "FPR": 3.6223,
+          "FNR": 63.2058,
+          "Prec": 18.7037,
+          "Rec": 36.7942,
+          "F1": 24.8005,
+          "Acc": 95.0581,
+          "MCC": 23.9141
+        },
+        "at_val_vds_thr": {
+          "thr": 0.6095241625665028,
+          "TP": 47,
+          "FN": 502,
+          "FP": 102,
+          "TN": 24137,
+          "FPR": 0.4208,
+          "FNR": 91.439,
+          "Prec": 31.5436,
+          "Rec": 8.561,
+          "F1": 13.467,
+          "Acc": 97.5633,
+          "MCC": 15.498
+        }
+      },
+      "strat_boot_CI95": {
+        "ROC-AUC": {
+          "mean": 85.067,
+          "ci_low": 83.247,
+          "ci_high": 86.628
+        },
+        "AP": {
+          "mean": 16.114,
+          "ci_low": 13.696,
+          "ci_high": 18.878
+        },
+        "pAUC@0.5%": {
+          "mean": 5.132,
+          "ci_low": 3.496,
+          "ci_high": 7.049
+        },
+        "VD-S@ROC0.5%": {
+          "mean": 90.318,
+          "ci_low": 86.885,
+          "ci_high": 93.078
+        },
+        "F1@val_f1": {
+          "mean": 24.841,
+          "ci_low": 22.277,
+          "ci_high": 27.412
+        },
+        "FNR@val_vds": {
+          "mean": 91.421,
+          "ci_low": 89.071,
+          "ci_high": 93.807
+        },
+        "FPR@val_vds": {
+          "mean": 0.424,
+          "ci_low": 0.342,
+          "ci_high": 0.507
+        }
+      }
+    },
+    "M1_unixcoder_1024_full_auxdiff_pair_seed42": {
+      "point": {
+        "n": 24788,
+        "n_pos": 549,
+        "ROC-AUC": 83.9438,
+        "AP": 13.4106,
+        "pAUC@0.5%": 3.8256,
+        "VD-S@ROC0.5%": 93.0783,
+        "FPR@ROC0.5%": 0.4951,
+        "thr_vds_roc05": 0.5912513068255869,
+        "VD-S@ROC1.0%": 87.2495,
+        "at_0.5": {
+          "thr": 0.5,
+          "TP": 52,
+          "FN": 497,
+          "FP": 188,
+          "TN": 24051,
+          "FPR": 0.7756,
+          "FNR": 90.5282,
+          "Prec": 21.6667,
+          "Rec": 9.4718,
+          "F1": 13.1812,
+          "Acc": 97.2366,
+          "MCC": 13.0694
+        },
+        "at_val_f1_thr": {
+          "thr": 0.21866937668390204,
+          "TP": 128,
+          "FN": 421,
+          "FP": 493,
+          "TN": 23746,
+          "FPR": 2.0339,
+          "FNR": 76.6849,
+          "Prec": 20.6119,
+          "Rec": 23.3151,
+          "F1": 21.8803,
+          "Acc": 96.3127,
+          "MCC": 20.0393
+        },
+        "at_val_vds_thr": {
+          "thr": 0.5959629393988093,
+          "TP": 36,
+          "FN": 513,
+          "FP": 113,
+          "TN": 24126,
+          "FPR": 0.4662,
+          "FNR": 93.4426,
+          "Prec": 24.1611,
+          "Rec": 6.5574,
+          "F1": 10.3152,
+          "Acc": 97.4746,
+          "MCC": 11.5969
+        }
+      },
+      "strat_boot_CI95": {
+        "ROC-AUC": {
+          "mean": 83.955,
+          "ci_low": 82.254,
+          "ci_high": 85.548
+        },
+        "AP": {
+          "mean": 13.605,
+          "ci_low": 11.687,
+          "ci_high": 15.783
+        },
+        "pAUC@0.5%": {
+          "mean": 3.846,
+          "ci_low": 2.46,
+          "ci_high": 5.355
+        },
+        "VD-S@ROC0.5%": {
+          "mean": 93.04,
+          "ci_low": 90.71,
+          "ci_high": 95.264
+        },
+        "F1@val_f1": {
+          "mean": 21.791,
+          "ci_low": 18.884,
+          "ci_high": 24.792
+        },
+        "FNR@val_vds": {
+          "mean": 93.46,
+          "ci_low": 91.439,
+          "ci_high": 95.446
+        },
+        "FPR@val_vds": {
+          "mean": 0.464,
+          "ci_low": 0.375,
+          "ci_high": 0.553
+        }
+      }
+    },
+    "H5_wade_1024x5_seed42": {
+      "point": {
+        "n": 24788,
+        "n_pos": 549,
+        "ROC-AUC": 26.3031,
+        "AP": 1.3602,
+        "pAUC@0.5%": 0.0,
+        "VD-S@ROC0.5%": 100.0,
+        "FPR@ROC0.5%": 0.0041,
+        "thr_vds_roc05": 0.9930809529774668,
+        "VD-S@ROC1.0%": 100.0,
+        "at_0.5": {
+          "thr": 0.5,
+          "TP": 231,
+          "FN": 318,
+          "FP": 18146,
+          "TN": 6093,
+          "FPR": 74.8628,
+          "FNR": 57.9235,
+          "Prec": 1.257,
+          "Rec": 42.0765,
+          "F1": 2.4411,
+          "Acc": 25.5123,
+          "MCC": -11.0188
+        },
+        "at_val_f1_thr": {
+          "thr": 0.005955773147960888,
+          "TP": 545,
+          "FN": 4,
+          "FP": 24201,
+          "TN": 38,
+          "FPR": 99.8432,
+          "FNR": 0.7286,
+          "Prec": 2.2024,
+          "Rec": 99.2714,
+          "F1": 4.3092,
+          "Acc": 2.3519,
+          "MCC": -2.0461
+        },
+        "at_val_vds_thr": {
+          "thr": 0.9838965816694892,
+          "TP": 0,
+          "FN": 549,
+          "FP": 78,
+          "TN": 24161,
+          "FPR": 0.3218,
+          "FNR": 100.0,
+          "Prec": 0.0,
+          "Rec": 0.0,
+          "F1": 0.0,
+          "Acc": 97.4706,
+          "MCC": -0.8456
+        }
+      },
+      "strat_boot_CI95": {
+        "ROC-AUC": {
+          "mean": 26.311,
+          "ci_low": 24.474,
+          "ci_high": 28.318
+        },
+        "AP": {
+          "mean": 1.366,
+          "ci_low": 1.336,
+          "ci_high": 1.404
+        },
+        "pAUC@0.5%": {
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "VD-S@ROC0.5%": {
+          "mean": 100.0,
+          "ci_low": 100.0,
+          "ci_high": 100.0
+        },
+        "F1@val_f1": {
+          "mean": 4.31,
+          "ci_low": 4.278,
+          "ci_high": 4.334
+        },
+        "FNR@val_vds": {
+          "mean": 100.0,
+          "ci_low": 100.0,
+          "ci_high": 100.0
+        },
+        "FPR@val_vds": {
+          "mean": 0.321,
+          "ci_low": 0.252,
+          "ci_high": 0.396
+        }
+      }
+    },
+    "V1_cas_wade_hard12_seed42": {
+      "point": {
+        "n": 24788,
+        "n_pos": 549,
+        "ROC-AUC": 58.7761,
+        "AP": 3.3018,
+        "pAUC@0.5%": 1.0312,
+        "VD-S@ROC0.5%": 97.9964,
+        "FPR@ROC0.5%": 0.4744,
+        "thr_vds_roc05": 0.6958457227326841,
+        "VD-S@ROC1.0%": 97.8142,
+        "at_0.5": {
+          "thr": 0.5,
+          "TP": 25,
+          "FN": 524,
+          "FP": 488,
+          "TN": 23751,
+          "FPR": 2.0133,
+          "FNR": 95.4463,
+          "Prec": 4.8733,
+          "Rec": 4.5537,
+          "F1": 4.7081,
+          "Acc": 95.9174,
+          "MCC": 2.6261
+        },
+        "at_val_f1_thr": {
+          "thr": 0.3064815237049707,
+          "TP": 82,
+          "FN": 467,
+          "FP": 1992,
+          "TN": 22247,
+          "FPR": 8.2182,
+          "FNR": 85.0638,
+          "Prec": 3.9537,
+          "Rec": 14.9362,
+          "F1": 6.2524,
+          "Acc": 90.0799,
+          "MCC": 3.5706
+        },
+        "at_val_vds_thr": {
+          "thr": 0.745029166685502,
+          "TP": 8,
+          "FN": 541,
+          "FP": 71,
+          "TN": 24168,
+          "FPR": 0.2929,
+          "FNR": 98.5428,
+          "Prec": 10.1266,
+          "Rec": 1.4572,
+          "F1": 2.5478,
+          "Acc": 97.5311,
+          "MCC": 3.0399
+        }
+      },
+      "strat_boot_CI95": {
+        "ROC-AUC": {
+          "mean": 58.795,
+          "ci_low": 56.266,
+          "ci_high": 61.415
+        },
+        "AP": {
+          "mean": 3.38,
+          "ci_low": 2.912,
+          "ci_high": 3.94
+        },
+        "pAUC@0.5%": {
+          "mean": 1.031,
+          "ci_low": 0.383,
+          "ci_high": 1.751
+        },
+        "VD-S@ROC0.5%": {
+          "mean": 98.054,
+          "ci_low": 96.721,
+          "ci_high": 99.089
+        },
+        "F1@val_f1": {
+          "mean": 6.234,
+          "ci_low": 5.085,
+          "ci_high": 7.454
+        },
+        "FNR@val_vds": {
+          "mean": 98.549,
+          "ci_low": 97.632,
+          "ci_high": 99.454
+        },
+        "FPR@val_vds": {
+          "mean": 0.292,
+          "ci_low": 0.227,
+          "ci_high": 0.363
+        }
+      }
+    }
+  },
+  "global_paired_deltas": {
+    "T1_surf_1024x3_seed42__vs__B0_unixcoder_official_seed42": {
+      "ROC-AUC": {
+        "delta_mean": 2.09,
+        "ci_low": 1.154,
+        "ci_high": 3.099,
+        "p_boot": 0.0
+      },
+      "AP": {
+        "delta_mean": 1.725,
+        "ci_low": -0.076,
+        "ci_high": 3.485,
+        "p_boot": 0.07
+      },
+      "pAUC@0.5%": {
+        "delta_mean": -0.76,
+        "ci_low": -2.584,
+        "ci_high": 0.972,
+        "p_boot": 0.392
+      },
+      "VD-S@ROC0.5%": {
+        "delta_mean": 0.791,
+        "ci_low": -2.004,
+        "ci_high": 3.461,
+        "p_boot": 0.634
+      }
+    },
+    "M1_unixcoder_1024_full_auxdiff_pair_seed42__vs__T1_surf_1024x3_seed42": {
+      "ROC-AUC": {
+        "delta_mean": -1.112,
+        "ci_low": -1.874,
+        "ci_high": -0.337,
+        "p_boot": 0.008
+      },
+      "AP": {
+        "delta_mean": -2.51,
+        "ci_low": -4.674,
+        "ci_high": -0.591,
+        "p_boot": 0.004
+      },
+      "pAUC@0.5%": {
+        "delta_mean": -1.286,
+        "ci_low": -3.494,
+        "ci_high": 0.687,
+        "p_boot": 0.196
+      },
+      "VD-S@ROC0.5%": {
+        "delta_mean": 2.722,
+        "ci_low": -0.546,
+        "ci_high": 6.375,
+        "p_boot": 0.1
+      }
+    },
+    "B0_unixcoder_official_seed42__vs__L3_surface_HGBT": {
+      "ROC-AUC": {
+        "delta_mean": -0.407,
+        "ci_low": -1.76,
+        "ci_high": 0.919,
+        "p_boot": 0.594
+      },
+      "AP": {
+        "delta_mean": 2.126,
+        "ci_low": -0.422,
+        "ci_high": 4.532,
+        "p_boot": 0.108
+      },
+      "pAUC@0.5%": {
+        "delta_mean": 1.955,
+        "ci_low": -0.357,
+        "ci_high": 4.155,
+        "p_boot": 0.086
+      },
+      "VD-S@ROC0.5%": {
+        "delta_mean": -3.432,
+        "ci_low": -6.74,
+        "ci_high": 0.0,
+        "p_boot": 0.058
+      }
+    },
+    "T1_surf_1024x3_seed42__vs__L3_surface_HGBT": {
+      "ROC-AUC": {
+        "delta_mean": 1.683,
+        "ci_low": 0.461,
+        "ci_high": 2.842,
+        "p_boot": 0.006
+      },
+      "AP": {
+        "delta_mean": 3.852,
+        "ci_low": 1.456,
+        "ci_high": 6.533,
+        "p_boot": 0.0
+      },
+      "pAUC@0.5%": {
+        "delta_mean": 1.194,
+        "ci_low": -0.944,
+        "ci_high": 3.48,
+        "p_boot": 0.274
+      },
+      "VD-S@ROC0.5%": {
+        "delta_mean": -2.641,
+        "ci_low": -6.198,
+        "ci_high": 0.729,
+        "p_boot": 0.148
+      }
+    }
+  },
+  "multiseed_summaries": {
+    "B0_3seed": {
+      "seeds": [
+        "B0_unixcoder_official_seed42",
+        "B0_unixcoder_official_seed43",
+        "B0_unixcoder_official_seed44"
+      ],
+      "PRankHalf_mean_sd": [
+        44.25,
+        0.65
+      ],
+      "PRankHalf_strict_clean_mean_sd": [
+        43.29,
+        0.21
+      ],
+      "PC05_mean_sd": [
+        0.11,
+        0.16
+      ],
+      "PNet05_mean_sd": [
+        -0.11,
+        0.16
+      ]
+    },
+    "H5_3seed": {
+      "seeds": [
+        "H5_wade_1024x5_seed42",
+        "H5_wade_1024x5_seed43",
+        "H5_wade_1024x5_seed44"
+      ],
+      "PRankHalf_mean_sd": [
+        65.29,
+        2.65
+      ],
+      "PRankHalf_strict_clean_mean_sd": [
+        67.1,
+        3.21
+      ],
+      "PC05_mean_sd": [
+        11.34,
+        1.53
+      ],
+      "PNet05_mean_sd": [
+        8.97,
+        0.61
+      ]
+    }
+  },
+  "hf_external_dataset_discovery": {
+    "cvefixes": [
+      "MickyMike/cvefixes_bigvul",
+      "DetectVul/CVEFixes",
+      "neuralsentry/bigvul_devign_cvefixes_neuralsentry_commits",
+      "ecwk/vulnerable-functions-and-commits_cvefixes-2022",
+      "QLWD/cvefixes_alpaca",
+      "GAOiii/cvefixes_bigvul_deduplication",
+      "starsofchance/CVEfixes_v1.0.8",
+      "CoQuIR/CVEFixes"
+    ],
+    "megavul": [
+      "tronganhwork/CoVulPecker-Megavul",
+      "ods01/MegaVul_simple",
+      "hitoshura25/megavul",
+      "athrv/megavul-vulnerability-detection",
+      "athrv/megavul-vulnerability-detection-java",
+      "pichulol/bigvul-megavul-clean-shuffled-10k",
+      "pichulol/bigvul-megavul-family-groups-v2",
+      "LANA-CyberSecurity/megavul-hf"
+    ],
+    "cleanvul": [
+      "yikun-li/CleanVul",
+      "wrynx/cleanvul-py",
+      "wrynx/cleanvul-js",
+      "LANA-CyberSecurity/cleanvul"
+    ],
+    "reposvul": [
+      "nasirhm/reposvul",
+      "vivi-yu/reposvul_processed_dataset",
+      "vivi-yu/reposvul_processed_dataset_cleaned",
+      "vivi-yu/reposvul_processed_dataset_cleaned_orm",
+      "LANA-CyberSecurity/reposvul-gdrive"
+    ],
+    "vulnpatch": [
+      "xin1997/vulnpatchpairs_all_only_input",
+      "XOR-Sciences/vuln-patching-training-data"
+    ],
+    "primevul": [
+      "nimaster/primevul_dataset",
+      "xin1997/primevul_all_only_input",
+      "colin/PrimeVul",
+      "ASSERT-KTH/PrimeVul",
+      "Hyunwen/PrimeVul_v0.1",
+      "mahdin70/merged_bigvul_primevul",
+      "mahdin70/balanced_merged_bigvul_primevul",
+      "ussooraj/PrimeVul"
+    ]
+  },
+  "elapsed_sec": 2042.4
+}

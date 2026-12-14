@@ -176,15 +176,21 @@ def compute_caclr_loss(emb, y, temp=0.5):
 
 
 @torch.no_grad()
-def predict_all(model, split_dict, win_len, stride, max_windows, cls_id, sep_id, pad_id, device, extra_rows=None, use_pair_head=False):
+def predict_all(model, split_dict, win_len, stride, max_windows, cls_id, sep_id, pad_id, device, extra_rows=None, use_pair_head=False, subset_idx_set=None):
     model.eval()
     n = len(split_dict["idx"])
-    seqs = [get_seq(split_dict, i) for i in range(n)]
-    idxs = [int(split_dict["idx"][i]) for i in range(n)]
+    seqs = []
+    idxs = []
+    for i in range(n):
+        k = int(split_dict["idx"][i])
+        if subset_idx_set is not None and k not in subset_idx_set:
+            continue
+        seqs.append(get_seq(split_dict, i))
+        idxs.append(k)
     if extra_rows:
         seen = set(idxs)
         for r_idx, r_toks in extra_rows:
-            if r_idx not in seen:
+            if r_idx not in seen and (subset_idx_set is None or r_idx in subset_idx_set):
                 seqs.append(r_toks); idxs.append(r_idx); seen.add(r_idx)
     order = sorted(range(len(seqs)), key=lambda i: len(seqs[i]), reverse=True)
     lmap = {}
@@ -210,6 +216,16 @@ def predict_all(model, split_dict, win_len, stride, max_windows, cls_id, sep_id,
             if use_pair_head:
                 pmap[k] = float(pv[bi])
     return lmap, pmap
+
+
+def evaluate_paired_only(lmap, split_name):
+    pair_rows = [json.loads(l) for l in open(os.path.join(DATA_ROOT, f"primevul_{split_name}_paired.jsonl"))]
+    v_lg, x_lg = [], []
+    for i in range(0, len(pair_rows), 2):
+        r0, r1 = pair_rows[i], pair_rows[i + 1]
+        v, x = (r0, r1) if int(r0["target"]) == 1 else (r1, r0)
+        v_lg.append(lmap[int(v["idx"])]); x_lg.append(lmap[int(x["idx"])])
+    return eval_paired_unified(np.array(v_lg, dtype=np.float64), np.array(x_lg, dtype=np.float64))
 
 
 def evaluate_full_split(lmap, split_name, val_thrs=None):
@@ -328,6 +344,10 @@ def main():
 
     # Precompute data pools
     matched_unpaired_negs = build_length_cwe_matched_unpaired_negs(train_d, tp_d, rng) if args.data_mode in ("matched_unpaired",) or args.rank_mode == "len_matched_pair" else None
+    fixed_rand_pos = rng.choice(all_pos_idx, size=n_pairs, replace=False) if args.data_mode == "rand_sub" else None
+    fixed_rand_neg = rng.choice(all_neg_idx, size=n_pairs, replace=False) if args.data_mode == "rand_sub" else None
+    val_pair_rows_meta = [json.loads(l) for l in open(os.path.join(DATA_ROOT, "primevul_valid_paired.jsonl"))]
+    val_pair_idx_set = set(int(r["idx"]) for r in val_pair_rows_meta)
     hard_neg_pool = None
     if args.data_mode == "paired_hard_anchor" and os.path.exists(args.hard_neg_npy):
         tr_sc = np.load(args.hard_neg_npy)
@@ -363,8 +383,7 @@ def main():
             if args.data_mode == "paired_indep":
                 ep_pos, ep_neg = paired_v_idx, paired_x_idx
             elif args.data_mode == "rand_sub":
-                ep_pos = rng.choice(all_pos_idx, size=n_pairs, replace=False)
-                ep_neg = rng.choice(all_neg_idx, size=n_pairs, replace=False)
+                ep_pos, ep_neg = fixed_rand_pos, fixed_rand_neg
             elif args.data_mode == "matched_unpaired":
                 ep_pos, ep_neg = paired_v_idx, matched_unpaired_negs
             else:  # balanced_full: fresh 1:1 balanced draw each epoch
@@ -527,19 +546,23 @@ def main():
                     torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
                     optimizer.step(); scheduler.step(); optimizer.zero_grad(set_to_none=True)
 
-        # Validation evaluation
-        val_l, val_pl = predict_all(model, valid_d, args.win_len, args.stride, args.max_windows, cls_id, sep_id, pad_id, device, use_pair_head=(args.head_type == "two_head"))
-        vu, vp, v_thrs = evaluate_full_split(val_l, "valid")
-        vp_pairhead = None
-        if args.head_type == "two_head":
-            _, vp_pairhead, v_thrs_ph = evaluate_full_split(val_pl, "valid")
-            sel = vu["AP"] + 0.5 * vp_pairhead["P-RankHalf"]
-        elif args.select_rule == "paired":
+        # Validation evaluation (use fast 960-func val_paired subset during epochs when select_rule=='paired' — exact same sel math!)
+        if args.select_rule == "paired" and args.head_type != "two_head":
+            val_l, _ = predict_all(model, valid_d, args.win_len, args.stride, args.max_windows, cls_id, sep_id, pad_id, device, subset_idx_set=val_pair_idx_set)
+            vp = evaluate_paired_only(val_l, "valid")
+            vu = None; v_thrs = None; vp_pairhead = None
             sel = vp["P-RankHalf"] + 0.5 * vp["at_0.5"]["P-Net_YoudenJ"] + 0.5 * vp["at_fitted_pair_thr"]["P-C"]
-        elif args.select_rule == "global_ap":
-            sel = vu["AP"] + 0.2 * vu["ROC-AUC"]
         else:
-            sel = vu["AP"] + 0.4 * vp["P-RankHalf"] + 0.4 * vp["at_0.5"]["P-Net_YoudenJ"]
+            val_l, val_pl = predict_all(model, valid_d, args.win_len, args.stride, args.max_windows, cls_id, sep_id, pad_id, device, use_pair_head=(args.head_type == "two_head"))
+            vu, vp, v_thrs = evaluate_full_split(val_l, "valid")
+            vp_pairhead = None
+            if args.head_type == "two_head":
+                _, vp_pairhead, v_thrs_ph = evaluate_full_split(val_pl, "valid")
+                sel = vu["AP"] + 0.5 * vp_pairhead["P-RankHalf"]
+            elif args.select_rule == "global_ap":
+                sel = vu["AP"] + 0.2 * vu["ROC-AUC"]
+            else:
+                sel = vu["AP"] + 0.4 * vp["P-RankHalf"] + 0.4 * vp["at_0.5"]["P-Net_YoudenJ"]
 
         is_best = sel > best_sel
         if is_best:
@@ -547,9 +570,10 @@ def main():
             best_ep = ep
             best_val_pack = (vu, vp, v_thrs, vp_pairhead)
             torch.save(model.state_dict(), ckpt_path)
+        val_glob_str = f"VAL ROC={vu['ROC-AUC']:.2f} AP={vu['AP']:.2f} VDS={vu['VD-S@ROC0.5%']:.2f}" if vu is not None else "VAL(paired-fast)"
         print(
             f"  Ep {ep}/{args.epochs} ({time.time()-ep_t0:.0f}s) loss={loss_sum/max(1,n_st):.3f} sel={sel:.2f}{'*' if is_best else ''} | "
-            f"VAL ROC={vu['ROC-AUC']:.2f} AP={vu['AP']:.2f} VDS={vu['VD-S@ROC0.5%']:.2f} | "
+            f"{val_glob_str} | "
             f"PRankHalf={vp['P-RankHalf']:.2f} (R={vp['P-Rank']:.2f} Tie={vp['P-Tie']:.2f}) PC05={vp['at_0.5']['P-C']:.2f} Net={vp['at_0.5']['P-Net_YoudenJ']:+.2f}",
             flush=True,
         )
